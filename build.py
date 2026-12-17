@@ -75,9 +75,9 @@ def build(lang):
 {script}
 </script>
 <script>
-if ("serviceWorker" in navigator) {
+if ("serviceWorker" in navigator) {{
   navigator.serviceWorker.register("{prefix}sw.js");
-}
+}}
 </script>
 </body>
 </html>
