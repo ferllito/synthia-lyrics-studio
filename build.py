@@ -37,6 +37,7 @@ def build(lang):
         if marker not in script: raise ValueError('Could not find browser UI entry point')
         inject = read('app/english.js') + ('\n' + i18n.labels_js(lang) if local else '')
         script = script.replace(marker, inject + '\n' + marker, 1)
+    prefix = '../' if folder else './'
     alternates = '\n'.join(f'<link rel="alternate" hreflang="{hl}" href="{i18n.BASE}{f + "/" if f else ""}">' for c, f, hl, _ in i18n.EDITIONS)
     html_lang = dict((c, hl) for c, _, hl, _ in i18n.EDITIONS)[lang]
     html = f'''<!doctype html>
@@ -54,6 +55,11 @@ def build(lang):
 <meta property="og:url" content="{canonical}">
 <meta name="twitter:card" content="summary">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Crect width=%2264%22 height=%2264%22 rx=%2212%22 fill=%22%230b0d12%22/%3E%3Cpath d=%22M44 18H26L20 24V30L38 34V40L32 46H18%22 fill=%22none%22 stroke=%22%2300d9ff%22 stroke-width=%226%22/%3E%3C/svg%3E">
+<link rel="manifest" href="{prefix}manifest.webmanifest">
+<meta name="theme-color" content="#000000">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="apple-touch-icon" href="{prefix}icon-192.PNG">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <style>
@@ -67,6 +73,11 @@ def build(lang):
 </script>
 <script>
 {script}
+</script>
+<script>
+if ("serviceWorker" in navigator) {
+  navigator.serviceWorker.register("{prefix}sw.js");
+}
 </script>
 </body>
 </html>
