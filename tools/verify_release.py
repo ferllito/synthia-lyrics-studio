@@ -42,6 +42,10 @@ def main():
     require(manifest.get('lang') == 'es', 'PWA manifest language')
     require(manifest.get('start_url') == './index.html', 'PWA start URL')
     require(manifest.get('name') == 'SYNTHIA Estudio de letras', 'PWA name')
+    worker = (ROOT / 'sw.js').read_text(encoding='utf-8')
+    require('const CACHE = "synthia-v2";' in worker, 'PWA cache version')
+    require('self.addEventListener("activate"' in worker, 'PWA cache cleanup')
+    require('await self.skipWaiting();' in worker and 'await self.clients.claim();' in worker, 'PWA worker update lifecycle')
     for code, folder, _, _ in i18n.EDITIONS:
         path = ROOT / folder / 'index.html'
         html = path.read_text(encoding='utf-8')
