@@ -2,8 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://synthia-creative.github.io/synthia-lyrics-studio/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://synthia-creative.github.io/synthia-lyrics-studio/"/>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://synthia-creative.github.io/synthia-lyrics-studio/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://synthia-creative.github.io/synthia-lyrics-studio/ja/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://synthia-creative.github.io/synthia-lyrics-studio/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://synthia-creative.github.io/synthia-lyrics-studio/zh-hant/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://synthia-creative.github.io/synthia-lyrics-studio/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://synthia-creative.github.io/synthia-lyrics-studio/ko/"/>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://synthia-creative.github.io/synthia-lyrics-studio/id/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://synthia-creative.github.io/synthia-lyrics-studio/vi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://synthia-creative.github.io/synthia-lyrics-studio/"/>
+  </url>
+  <url>
+    <loc>https://synthia-creative.github.io/synthia-lyrics-studio/ja/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://synthia-creative.github.io/synthia-lyrics-studio/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://synthia-creative.github.io/synthia-lyrics-studio/ja/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://synthia-creative.github.io/synthia-lyrics-studio/en/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://synthia-creative.github.io/synthia-lyrics-studio/zh-hant/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://synthia-creative.github.io/synthia-lyrics-studio/zh-hans/"/>
@@ -14,8 +28,9 @@
   </url>
   <url>
     <loc>https://synthia-creative.github.io/synthia-lyrics-studio/en/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://synthia-creative.github.io/synthia-lyrics-studio/"/>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://synthia-creative.github.io/synthia-lyrics-studio/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://synthia-creative.github.io/synthia-lyrics-studio/ja/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://synthia-creative.github.io/synthia-lyrics-studio/en/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://synthia-creative.github.io/synthia-lyrics-studio/zh-hant/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://synthia-creative.github.io/synthia-lyrics-studio/zh-hans/"/>
@@ -26,8 +41,9 @@
   </url>
   <url>
     <loc>https://synthia-creative.github.io/synthia-lyrics-studio/zh-hant/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://synthia-creative.github.io/synthia-lyrics-studio/"/>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://synthia-creative.github.io/synthia-lyrics-studio/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://synthia-creative.github.io/synthia-lyrics-studio/ja/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://synthia-creative.github.io/synthia-lyrics-studio/en/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://synthia-creative.github.io/synthia-lyrics-studio/zh-hant/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://synthia-creative.github.io/synthia-lyrics-studio/zh-hans/"/>
@@ -38,8 +54,9 @@
   </url>
   <url>
     <loc>https://synthia-creative.github.io/synthia-lyrics-studio/zh-hans/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://synthia-creative.github.io/synthia-lyrics-studio/"/>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://synthia-creative.github.io/synthia-lyrics-studio/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://synthia-creative.github.io/synthia-lyrics-studio/ja/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://synthia-creative.github.io/synthia-lyrics-studio/en/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://synthia-creative.github.io/synthia-lyrics-studio/zh-hant/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://synthia-creative.github.io/synthia-lyrics-studio/zh-hans/"/>
@@ -50,8 +67,9 @@
   </url>
   <url>
     <loc>https://synthia-creative.github.io/synthia-lyrics-studio/ko/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://synthia-creative.github.io/synthia-lyrics-studio/"/>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://synthia-creative.github.io/synthia-lyrics-studio/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://synthia-creative.github.io/synthia-lyrics-studio/ja/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://synthia-creative.github.io/synthia-lyrics-studio/en/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://synthia-creative.github.io/synthia-lyrics-studio/zh-hant/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://synthia-creative.github.io/synthia-lyrics-studio/zh-hans/"/>
@@ -62,8 +80,9 @@
   </url>
   <url>
     <loc>https://synthia-creative.github.io/synthia-lyrics-studio/id/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://synthia-creative.github.io/synthia-lyrics-studio/"/>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://synthia-creative.github.io/synthia-lyrics-studio/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://synthia-creative.github.io/synthia-lyrics-studio/ja/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://synthia-creative.github.io/synthia-lyrics-studio/en/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://synthia-creative.github.io/synthia-lyrics-studio/zh-hant/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://synthia-creative.github.io/synthia-lyrics-studio/zh-hans/"/>
@@ -74,8 +93,9 @@
   </url>
   <url>
     <loc>https://synthia-creative.github.io/synthia-lyrics-studio/vi/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://synthia-creative.github.io/synthia-lyrics-studio/"/>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://synthia-creative.github.io/synthia-lyrics-studio/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://synthia-creative.github.io/synthia-lyrics-studio/ja/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://synthia-creative.github.io/synthia-lyrics-studio/en/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://synthia-creative.github.io/synthia-lyrics-studio/zh-hant/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://synthia-creative.github.io/synthia-lyrics-studio/zh-hans/"/>

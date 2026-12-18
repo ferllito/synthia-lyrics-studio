@@ -1,6 +1,6 @@
 # JIZURA 字面 — 文字PV自動構成ツール
 
-**English edition:** [Open the app](https://synthia-creative.github.io/synthia-lyrics-studio/en/) · [English guide](../README.en.md)　／　**Bahasa Indonesia**：[Buka](https://synthia-creative.github.io/synthia-lyrics-studio/id/) · [Panduan](../README.id.md)　**Tiếng Việt**：[Mở](https://synthia-creative.github.io/synthia-lyrics-studio/vi/) · [Hướng dẫn](../README.vi.md)　**繁體中文**：[開啟](https://synthia-creative.github.io/synthia-lyrics-studio/zh-hant/)　**简体中文**：[打开](https://synthia-creative.github.io/synthia-lyrics-studio/zh-hans/)　**한국어**：[열기](https://synthia-creative.github.io/synthia-lyrics-studio/ko/) · [한국어 가이드](../README.ko.md)
+**Español:** [Abrir la aplicación](https://synthia-creative.github.io/synthia-lyrics-studio/)　／　**English edition:** [Open the app](https://synthia-creative.github.io/synthia-lyrics-studio/en/) · [English guide](../README.en.md)　／　**Bahasa Indonesia**：[Buka](https://synthia-creative.github.io/synthia-lyrics-studio/id/) · [Panduan](../README.id.md)　**Tiếng Việt**：[Mở](https://synthia-creative.github.io/synthia-lyrics-studio/vi/) · [Hướng dẫn](../README.vi.md)　**繁體中文**：[開啟](https://synthia-creative.github.io/synthia-lyrics-studio/zh-hant/)　**简体中文**：[打开](https://synthia-creative.github.io/synthia-lyrics-studio/zh-hans/)　**한국어**：[열기](https://synthia-creative.github.io/synthia-lyrics-studio/ko/) · [한국어 가이드](../README.ko.md)
 
 英語版 AE パネル：[ScriptUI](https://synthia-creative.github.io/synthia-lyrics-studio/JIZURA_AE_en.jsx) · [CEP](https://synthia-creative.github.io/synthia-lyrics-studio/JIZURA_CEP_en.zip)
 
@@ -179,7 +179,7 @@
 <details>
 <summary><h3>画面の言語</h3></summary>
 
-画面は 日本語 / English / Bahasa Indonesia / Tiếng Việt / 繁體中文 / 简体中文 / 한국어 で表示できます（右上の言語メニュー）。プロジェクトの保存形式は共通で、どの言語の画面でも同じファイルを開けます。演出部品の名前は、日本語以外の画面では英語で表示します。
+画面は Español / 日本語 / English / Bahasa Indonesia / Tiếng Việt / 繁體中文 / 简体中文 / 한국어 で表示できます（右上の言語メニュー）。プロジェクトの保存形式は共通で、どの言語の画面でも同じファイルを開けます。演出部品の名前は、日本語以外の画面では英語で表示します。
 
 </details>
 

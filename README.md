@@ -4,7 +4,8 @@ v0.4.0にBallad Motion Engine v1.0を追加しました。バラードの3プリ
 
 JIZURAをベースにカスタマイズした、個人向けリリックモーション・MV制作Webアプリです。
 
-公開URL: https://synthia-creative.github.io/synthia-lyrics-studio/
+公開URL（スペイン語版）: https://synthia-creative.github.io/synthia-lyrics-studio/
+日本語版: https://synthia-creative.github.io/synthia-lyrics-studio/ja/
 GitHub: https://github.com/synthia-creative/synthia-lyrics-studio
 2026-10-04にGitHub Pagesで公開し、公開版のChrome・Edgeで主要機能を確認しました。[公開結果](docs/PUBLICATION.md)と[動作確認](docs/QA.md)を参照してください。
 

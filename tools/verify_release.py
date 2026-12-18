@@ -1,5 +1,6 @@
-"""7言語の生成HTML、公開URL、ライセンスとJavaScriptを検査する。"""
+"""8言語の生成HTML、公開URL、ライセンスとJavaScriptを検査する。"""
 from html.parser import HTMLParser
+import json
 from pathlib import Path
 import os
 import subprocess
@@ -37,9 +38,14 @@ def require(condition, message):
     if not condition: raise ValueError(message)
 
 def main():
+    manifest = json.loads((ROOT / 'manifest.webmanifest').read_text(encoding='utf-8'))
+    require(manifest.get('lang') == 'es', 'PWA manifest language')
+    require(manifest.get('start_url') == './index.html', 'PWA start URL')
+    require(manifest.get('name') == 'SYNTHIA Estudio de letras', 'PWA name')
     for code, folder, _, _ in i18n.EDITIONS:
         path = ROOT / folder / 'index.html'
         html = path.read_text(encoding='utf-8')
+        require(f'<html lang="{dict((c, hl) for c, _, hl, _ in i18n.EDITIONS)[code]}">' in html, f'{code}: html lang')
         parsed = Page(); parsed.feed(html)
         expected = config.SITE_URL + (folder + '/' if folder else '')
         canonical = [l['href'] for l in parsed.links if l.get('rel') == 'canonical']

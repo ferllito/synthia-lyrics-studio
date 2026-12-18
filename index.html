@@ -1,12 +1,13 @@
 <!doctype html>
-<html lang="ja">
+<html lang="es">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>SYNTHIA Lyrics Studio</title>
-<meta name="description" content="歌詞と音源からリリックモーション動画を制作できるブラウザベースのMV制作ツール。">
+<meta name="description" content="Crea videos de letras animadas desde el navegador y expórtalos a MP4.">
 <link rel="canonical" href="https://synthia-creative.github.io/synthia-lyrics-studio/">
-<link rel="alternate" hreflang="ja" href="https://synthia-creative.github.io/synthia-lyrics-studio/">
+<link rel="alternate" hreflang="es" href="https://synthia-creative.github.io/synthia-lyrics-studio/">
+<link rel="alternate" hreflang="ja" href="https://synthia-creative.github.io/synthia-lyrics-studio/ja/">
 <link rel="alternate" hreflang="en" href="https://synthia-creative.github.io/synthia-lyrics-studio/en/">
 <link rel="alternate" hreflang="zh-Hant" href="https://synthia-creative.github.io/synthia-lyrics-studio/zh-hant/">
 <link rel="alternate" hreflang="zh-Hans" href="https://synthia-creative.github.io/synthia-lyrics-studio/zh-hans/">
@@ -15,7 +16,7 @@
 <link rel="alternate" hreflang="vi" href="https://synthia-creative.github.io/synthia-lyrics-studio/vi/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="SYNTHIA Lyrics Studio">
-<meta property="og:description" content="歌詞と音源からリリックモーション動画を制作できるブラウザベースのMV制作ツール。">
+<meta property="og:description" content="Crea videos de letras animadas desde el navegador y expórtalos a MP4.">
 <meta property="og:url" content="https://synthia-creative.github.io/synthia-lyrics-studio/">
 <meta name="twitter:card" content="summary">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Crect width=%2264%22 height=%2264%22 rx=%2212%22 fill=%22%230b0d12%22/%3E%3Cpath d=%22M44 18H26L20 24V30L38 34V40L32 46H18%22 fill=%22none%22 stroke=%22%2300d9ff%22 stroke-width=%226%22/%3E%3C/svg%3E">
@@ -539,273 +540,273 @@ button:hover { border-color: #64748b; }
     <div class="tour-step mono muted"></div>
     <h3 id="tourTitle" class="tour-title"></h3>
     <p class="tour-text"></p>
-    <div class="tour-nav"><button class="tour-skip ghost small">スキップ</button><span class="tour-sp"></span><button class="tour-prev ghost small">戻る</button><button class="tour-next primary small">次へ</button></div>
+    <div class="tour-nav"><button class="tour-skip ghost small">Skip</button><span class="tour-sp"></span><button class="tour-prev ghost small">Back</button><button class="tour-next primary small">Next</button></div>
   </div>
 </div>
 <div id="app">
   <header class="bar">
     <div class="brand" aria-label="SYNTHIA Lyrics Studio"><span class="mark">SYNTHIA</span><span class="word">Lyrics Studio</span><span class="ver" title="Base: JIZURA v0.10.1">v0.4.0</span></div>
     <div class="proj">
-      <input id="songTitle" type="text" placeholder="曲名（タイトルカード・HUDに表示）" aria-label="曲名">
-      <input id="songArtist" type="text" placeholder="アーティスト" aria-label="アーティスト">
+      <input id="songTitle" type="text" placeholder="Título de la canción (se muestra en las tarjetas y el HUD)" aria-label="Título de la canción">
+      <input id="songArtist" type="text" placeholder="Artista" aria-label="Artista">
     </div>
-    <button id="btnOmakaseTop" class="primary omk-top" title="スタイル・雰囲気・演出・配色をまるごとランダムに">おまかせ</button>
-    <button id="btnMenu" class="ghost menu-btn" aria-expanded="false" aria-controls="appMenu">メニュー</button>
-    <div class="modes" role="group" aria-label="表示モード">
-      <button id="modeMobile" class="mode-mobile" aria-pressed="false" title="スマホ向けの画面（おまかせを上に固定、行はたたんで表示）">スマホ</button>
-      <button id="modeEasy" aria-pressed="false" title="おまかせボタン中心のシンプルな画面">かんたん</button>
-      <button id="modePro" aria-pressed="true" title="すべての設定を表示">詳細</button>
-      <button id="btnTour" class="ghost tour-btn" title="かんたんモードの使い方を案内します" aria-label="使い方の案内">？</button>
+    <button id="btnOmakaseTop" class="primary omk-top" title="Randomize style, mood, effects and palette">Randomize</button>
+    <button id="btnMenu" class="ghost menu-btn" aria-expanded="false" aria-controls="appMenu">Menu</button>
+    <div class="modes" role="group" aria-label="Modo del editor">
+      <button id="modeMobile" class="mode-mobile" aria-pressed="false" title="Phone layout (Randomize pinned at the top, lines folded)">Phone</button>
+      <button id="modeEasy" aria-pressed="false" title="Espacio sencillo centrado en la generación automática">Sencillo</button>
+      <button id="modePro" aria-pressed="true" title="Mostrar todos los ajustes">Avanzado</button>
+      <button id="btnTour" class="ghost tour-btn" title="A short tour of the Simple mode" aria-label="Tour">？</button>
     </div>
-    <label class="lang-switch"><span class="sr-only">Language</span><select aria-label="Language" onchange="if(this.value)location.href=this.value"><option value="index.html" lang="ja" selected>日本語</option><option value="en/index.html" lang="en">English</option><option value="zh-hant/index.html" lang="zh-Hant">繁體中文</option><option value="zh-hans/index.html" lang="zh-Hans">简体中文</option><option value="ko/index.html" lang="ko">한국어</option><option value="id/index.html" lang="id-ID">Bahasa Indonesia</option><option value="vi/index.html" lang="vi">Tiếng Việt</option></select></label>
+    <label class="lang-switch"><span class="sr-only">Idioma</span><select aria-label="Idioma" onchange="if(this.value)location.href=this.value"><option value="index.html" lang="es" selected>Español</option><option value="ja/index.html" lang="ja">Japonés</option><option value="en/index.html" lang="en">Inglés</option><option value="zh-hant/index.html" lang="zh-Hant">繁體中文</option><option value="zh-hans/index.html" lang="zh-Hans">简体中文</option><option value="ko/index.html" lang="ko">한국어</option><option value="id/index.html" lang="id-ID">Bahasa Indonesia</option><option value="vi/index.html" lang="vi">Tiếng Việt</option></select></label>
     <div class="acts">
-      <label class="file" title="保存したプロジェクト(.json)を開く">開く<input id="fileProject" type="file" accept=".json,application/json"></label>
-      <button id="btnSave" title="プロジェクトを .json で保存">保存</button>
-      <button id="btnAE" title="After Effects パネル用の構成データを書き出す">AE用に書き出し</button>
-      <button id="btnReset" class="ghost" title="歌詞・曲・設定・履歴をすべて消して、最初の状態に戻します">初期化</button>
-      <button id="btnTerms" class="ghost terms-open" title="出力物の権利とライセンス">利用について</button>
+      <label class="file" title="Abrir un proyecto guardado (.json)">Abrir<input id="fileProject" type="file" accept=".json,application/json"></label>
+      <button id="btnSave" title="Guardar proyecto como .json">Guardar</button>
+      <button id="btnAE" title="Export project data for the After Effects panel">Exportar para AE</button>
+      <button id="btnReset" class="ghost" title="Clear lyrics, song, settings and history and start over">Reset</button>
+      <button id="btnTerms" class="ghost terms-open" title="Rights and licenses for your exports">Acerca de / derechos</button>
     </div>
   </header>
 
   <main class="work">
     <!-- ================= left: lyrics & timing ================= -->
-    <section class="col col-left" aria-label="歌詞とタイミング">
+    <section class="col col-left" aria-label="Letra y sincronización">
       <div id="tapPanel" class="tapbox" hidden>
-          <div class="hint">曲に合わせて、各行が始まる瞬間に <span class="kbd">Space</span> かボタンを押してください。押し間違えたら <span class="kbd">Backspace</span> か「1つ戻る」。途中の行からやり直すときは、行一覧の ◎ を押します。1行に複数のカットがあるときは、カットが切り替わる瞬間に <span class="kbd">Tab</span> を押すと、その行のカットの開始時刻も合わせられます。</div>
-          <div class="tap-opts"><label>速さ <select id="tapRate" aria-label="タップ中の再生速度"><option value="1">1×</option><option value="0.75">0.75×</option><option value="0.5">0.5×</option></select></label><label><input type="checkbox" id="tapCount"> カウントダウン</label></div>
-          <div class="next">次: <b id="tapLine">—</b><b id="tapCountNum" class="tap-count" hidden></b></div>
+          <div class="hint">Press <span class="kbd">Space</span> or the button as each line starts. A wrong tap? Press <span class="kbd">Backspace</span> or “Undo tap”. To redo from a line in the middle, press ◎ in the line list.Si una línea tiene varios cortes, pulsa <span class="kbd">Tab</span> cuando deba cambiar el corte para ajustar también sus tiempos de inicio.</div>
+          <div class="tap-opts"><label>Velocidad <select id="tapRate" aria-label="Velocidad de reproducción al marcar"><option value="1">1×</option><option value="0.75">0.75×</option><option value="0.5">0.5×</option></select></label><label><input type="checkbox" id="tapCount"> Cuenta atrás</label></div>
+          <div class="next">Siguiente: <b id="tapLine">—</b><b id="tapCountNum" class="tap-count" hidden></b></div>
           <button id="tapBtn" class="tap">TAP</button>
-          <button id="tapBack" class="ghost">1つ戻る</button>
-          <button id="tapStop" class="ghost">終了する</button>
+          <button id="tapBack" class="ghost">Undo tap</button>
+          <button id="tapStop" class="ghost">Finalizar</button>
       </div>
       <div class="sec">
-        <div class="sec-h"><h2>曲とタイミング</h2></div>
-        <div id="audioName" class="muted audio-name">曲なし（読み込むと拍を検出してカットを合わせます）</div>
+        <div class="sec-h"><h2>Audio y sincronización</h2></div>
+        <div id="audioName" class="muted audio-name">Sin audio (carga una canción para detectar el ritmo y sincronizar los cortes)</div>
         <div class="row">
-          <label class="file" title="mp3 / wav / m4a など">曲を読み込む<input id="audioFile" type="file" accept="audio/*,.mp3,.wav,.m4a,.aac,.ogg,.flac"></label>
-          <button id="btnTap" title="曲を再生しながら各行の頭でタップ">タップで同期</button>
+          <label class="file" title="MP3, WAV, M4A y otros">Cargar audio<input id="audioFile" type="file" accept="audio/*,.mp3,.wav,.m4a,.aac,.ogg,.flac"></label>
+          <button id="btnTap" title="Marca el inicio de cada línea mientras suena la canción">Sincronizar al marcar</button>
         </div>
         <div class="fields pro-only">
-          <label class="field">BPM<input id="bpm" type="number" min="0" max="300" step="0.1" placeholder="自動"></label>
-          <label class="field">開始(秒)<input id="offset" type="number" min="0" step="0.05"></label>
-          <label class="field">行の長さ<input id="lineScale" type="number" min="0.4" max="3" step="0.05"></label>
+          <label class="field">BPM<input id="bpm" type="number" min="0" max="300" step="0.1" placeholder="Automático"></label>
+          <label class="field">Inicio (s)<input id="offset" type="number" min="0" step="0.05"></label>
+          <label class="field">Duración de línea<input id="lineScale" type="number" min="0.4" max="3" step="0.05"></label>
         </div>
         <div class="row pro-only">
-          <label class="row" style="gap:6px"><input id="snap" type="checkbox"> 拍にスナップ</label>
-          <button id="btnResetTimes" class="ghost small">手動タイミングを消す</button>
+          <label class="row" style="gap:6px"><input id="snap" type="checkbox"> Ajustar al ritmo</label>
+          <button id="btnResetTimes" class="ghost small">Borrar sincronización manual</button>
         </div>
       </div>
 
       <div class="sec">
-        <div class="sec-h"><h2>歌詞</h2><span class="sec-btns"><label class="file ghost small" title="LRC ファイル（タイムスタンプ付きの歌詞）を読み込み、今の歌詞と置き換えます（「元に戻す」で戻せます）">LRC を読み込む<input id="fileLrc" type="file" accept=".lrc,.txt,text/plain"></label><button id="btnClearLyrics" class="ghost small" title="歌詞と、行ごとのタイミング・指定・書き出す範囲を消します（「元に戻す」か Ctrl+Z で戻せます）">歌詞を消す</button><button id="btnSyntax" class="ghost small" aria-expanded="false">記法</button></span></div>
-        <textarea id="lyrics" rows="9" spellcheck="false" aria-label="歌詞（1行 = 1フレーズ）"></textarea>
-        <label class="lang-row">歌詞の言語<select id="lyricLang"><option value="auto">自動判定</option><option value="ja">日本語</option><option value="zh-Hant">繁體中文</option><option value="zh-Hans">简体中文</option><option value="ko">한국어</option><option value="en">English</option></select><span id="langNote" class="muted"></span></label>
+        <div class="sec-h"><h2>Letra</h2><span class="sec-btns"><label class="file ghost small" title="Carga un archivo LRC (letra con marcas de tiempo) en lugar de la letra actual (puedes recuperarla con Deshacer)">Cargar LRC<input id="fileLrc" type="file" accept=".lrc,.txt,text/plain"></label><button id="btnClearLyrics" class="ghost small" title="Clear the lyrics with their line timings, per-line settings and export range (Undo or Ctrl+Z brings them back)">Clear lyrics</button><button id="btnSyntax" class="ghost small" aria-expanded="false">Sintaxis</button></span></div>
+        <textarea id="lyrics" rows="9" spellcheck="false" aria-label="Letra (una frase por línea)"></textarea>
+        <label class="lang-row">Idioma de la letra<select id="lyricLang"><option value="auto">Detectar automáticamente</option><option value="ja">Japonés</option><option value="zh-Hant">繁體中文</option><option value="zh-Hans">简体中文</option><option value="ko">한국어</option><option value="en">Inglés</option></select><span id="langNote" class="muted"></span></label>
         <div id="syntax" class="syntax" hidden>
           <ul>
-            <li>1行が1フレーズ。空行は少し間を空けます</li>
-            <li><code>夜明けの色を/覚えてる</code> … <code>/</code> でカットの切れ目を指定</li>
-            <li><code>*透明*</code> … 強調（大きく・インパクト寄りの演出）</li>
-            <li>行末の <code>!</code> … フラッシュと揺れを入れる</li>
-            <li><code>歌詞|ruby or note</code> … 注釈レイアウトの小さな文字</li>
-            <li><code>[01:23.45]歌詞</code> … LRC のタイムスタンプをそのまま使用</li>
-            <li><code>[間奏 8]</code> … 8秒の間奏（歌詞は出さず、背景と装飾だけ）。秒数を省くと4秒、タップ同期やマーカーで長さを合わせられます</li>
-            <li><code>#</code> で始まる行 … コメント（無視）</li>
+            <li>Cada línea es una frase. Una línea vacía añade una pequeña pausa.</li>
+            <li><code>Recuerdo/el color del amanecer</code> … <code>/</code> marks a cut boundary</li>
+            <li><code>*transparent*</code> … emphasis (larger, stronger effects)</li>
+            <li>A trailing <code>!</code> … adds a flash and shake</li>
+            <li><code>Letra|lectura o nota</code> … smaller text in annotation layouts</li>
+            <li><code>[01:23.45]Letra</code> … uses an LRC timestamp</li>
+            <li><code>[interlude 8]</code> … an 8-second instrumental part (no lyrics, background and decorations only). Without a number it lasts 4 seconds; tap sync or markers set its length</li>
+            <li><code>#</code> starts a comment (ignored)</li>
           </ul>
         </div>
       </div>
 
       <div class="sec">
-        <div class="sec-h"><h2>行とカット</h2><span id="linesInfo" class="muted mono"></span></div>
+        <div class="sec-h"><h2>Líneas y cortes</h2><span id="linesInfo" class="muted mono"></span></div>
         <ol id="lineList"></ol>
       </div>
     </section>
 
     <!-- ================= center: stage ================= -->
-    <section class="col col-stage" aria-label="プレビュー">
+    <section class="col col-stage" aria-label="Vista previa">
       <div class="viewport" id="viewport"><canvas id="view" width="1280" height="720"></canvas><div id="viewMsg" class="overlay-msg" hidden></div><div id="keyBadge" class="key-badge" hidden></div><div id="toast" class="toast" role="status" aria-live="polite" hidden></div></div>
       <div class="transport">
-        <button id="btnPlay" class="play" aria-label="再生">▶</button>
+        <button id="btnPlay" class="play" aria-label="Reproducir">▶</button>
         <span id="timeNow" class="tc">00:00.00</span><span class="tc muted">/</span><span id="timeDur" class="tc muted">00:00.00</span>
-        <input id="scrub" type="range" min="0" max="10000" value="0" aria-label="再生位置">
-        <button id="btnLoop" class="ghost small" aria-pressed="true" title="全体を繰り返し">ループ</button>
-        <span class="vol"><button id="btnMute" class="ghost small" aria-pressed="false" title="クリックで消音／解除（プレビューだけ。書き出しの音量は変わりません）">音量</button><input id="vol" type="range" min="0" max="100" value="80" aria-label="プレビューの音量"></span>
+        <input id="scrub" type="range" min="0" max="10000" value="0" aria-label="Posición de reproducción">
+        <button id="btnLoop" class="ghost small" aria-pressed="true" title="Repetir todo">Repetir</button>
+        <span class="vol"><button id="btnMute" class="ghost small" aria-pressed="false" title="Click to mute / unmute (preview only — exports keep the original level)">Vol</button><input id="vol" type="range" min="0" max="100" value="80" aria-label="Preview volume"></span>
         <span class="hist-btns">
-          <button id="btnPrev" class="ghost small icon-txt" title="前の案に戻る" aria-label="前の案">◀</button>
-          <button id="btnNext" class="ghost small icon-txt" title="次の案へ進む" aria-label="次の案">▶</button>
+          <button id="btnPrev" class="ghost small icon-txt" title="Variación anterior" aria-label="Variación anterior">◀</button>
+          <button id="btnNext" class="ghost small icon-txt" title="Variación siguiente" aria-label="Variación siguiente">▶</button>
         </span>
-        <button id="btnShuffle" class="accent" title="設定はそのままで構成だけ再抽選（ロックした行は維持）">シャッフル</button>
-        <select class="themeSel" aria-label="おまかせのテーマ" title="おまかせのテーマ（選ぶと、その方向の中でおまかせします。必要な部品のスイッチもオンになります）"><option value="">テーマなし</option><option value="lyricpv">文字PV</option><option value="kinetic">キネティック</option><option value="wa">和風</option><option value="horror">ホラー</option><option value="pop">ポップ</option><option value="ballad">バラード</option></select>
-        <button id="btnOmakase" class="primary" title="スタイル・雰囲気・演出・配色をまるごとランダムに（キー R）">おまかせ</button>
+        <button id="btnShuffle" class="accent" title="Shuffle the arrangement, keeping locked lines">Mezclar</button>
+        <select class="themeSel" aria-label="Tema aleatorio" title="Tema aleatorio (al elegirlo, la generación se mantiene en ese estilo y activa los componentes necesarios)"><option value="">Sin tema</option><option value="lyricpv">Video de letras</option><option value="kinetic">Cinético</option><option value="wa">Japonés</option><option value="horror">Terror</option><option value="pop">Pop</option><option value="ballad">Balada</option></select>
+        <button id="btnOmakase" class="primary" title="Randomize style, mood, effects and colors (R)">Aleatorio</button>
       </div>
       <div class="tl-bar">
-        <span class="tl-hint muted">行の区切り（上の目盛り）はドラッグで動かせます。<span class="kbd">Shift</span> で拍に吸着しない</span>
+        <span class="tl-hint muted">Drag the line markers (top) to move line starts. Hold <span class="kbd">Shift</span> to ignore beats</span>
         <span class="tl-btns">
-          <button id="btnUndoEdit" class="ghost small" title="歌詞・タイミングの変更を元に戻す（Ctrl+Z）" disabled>元に戻す</button>
-          <button id="tlOut" class="ghost small icon-txt" title="縮小" aria-label="タイムラインを縮小">−</button>
-          <button id="tlIn" class="ghost small icon-txt" title="拡大（タイムライン上でホイールでも）" aria-label="タイムラインを拡大">＋</button>
-          <button id="tlFit" class="ghost small" title="全体を表示">全体</button>
+          <button id="btnUndoEdit" class="ghost small" title="Undo lyric and timing changes (Ctrl+Z)" disabled>Undo</button>
+          <button id="tlOut" class="ghost small icon-txt" title="Zoom out" aria-label="Zoom the timeline out">−</button>
+          <button id="tlIn" class="ghost small icon-txt" title="Zoom in (or scroll on the timeline)" aria-label="Zoom the timeline in">＋</button>
+          <button id="tlFit" class="ghost small" title="Show the whole song">Fit</button>
         </span>
       </div>
-      <canvas id="timeline" aria-label="タイムライン（クリックで移動・行の区切りはドラッグで調整）"></canvas>
+      <canvas id="timeline" aria-label="Timeline (click to seek, drag line markers to adjust)"></canvas>
       <div class="cutinfo" id="cutInfo"></div>
       <div id="cutPick" class="cut-pick pro-only" hidden>
         <div class="cut-pick-h">
-          <strong id="cutPickTitle">手法</strong>
-          <span class="muted" id="cutPickHint">このカットだけ差し替え</span>
-          <button type="button" id="cutPickAuto" class="ghost small">自動</button>
-          <button type="button" id="cutPickClose" class="ghost small" aria-label="閉じる">✕</button>
+          <strong id="cutPickTitle">Técnicas</strong>
+          <span class="muted" id="cutPickHint">Cambiar solo este corte</span>
+          <button type="button" id="cutPickAuto" class="ghost small">Automático</button>
+          <button type="button" id="cutPickClose" class="ghost small" aria-label="Cerrar">✕</button>
         </div>
         <div id="cutPickGrid" class="tech-grid checks"></div>
       </div>
     </section>
 
     <!-- ================= right: look & output ================= -->
-    <section class="col col-right" aria-label="スタイルと書き出し">
+    <section class="col col-right" aria-label="Estilo y exportación">
       <div id="easyPanel" class="easy" hidden>
         <div class="easy-hero">
-          <button id="btnOmakaseBig" class="omakase">おまかせで作る</button>
-          <label class="theme-row">テーマ<select class="themeSel" aria-label="おまかせのテーマ"><option value="">テーマなし</option><option value="lyricpv">文字PV</option><option value="kinetic">キネティック</option><option value="wa">和風</option><option value="horror">ホラー</option><option value="pop">ポップ</option><option value="ballad">バラード</option></select><small class="muted">選ぶと、その方向の中でおまかせします</small></label>
-          <p class="hint">押すたびに、スタイル・雰囲気・動き・配色・構成がまるごと変わります。キーボードの <span class="kbd">R</span> でも実行できます。</p>
+          <button id="btnOmakaseBig" class="omakase">Crear variación</button>
+          <label class="theme-row">Tema<select class="themeSel" aria-label="Tema aleatorio"><option value="">Sin tema</option><option value="lyricpv">Video de letras</option><option value="kinetic">Cinético</option><option value="wa">Japonés</option><option value="horror">Terror</option><option value="pop">Pop</option><option value="ballad">Balada</option></select><small class="muted">La generación aleatoria seguirá el estilo elegido</small></label>
+          <p class="hint">Cada vez que lo pulses, cambiarán el estilo, el ambiente, el movimiento, los colores y la composición. Pulsa <span class="kbd">R</span> para hacer lo mismo.</p>
           <div class="hist-row">
-            <button id="btnPrev2" class="ghost">◀ 前の案</button>
+            <button id="btnPrev2" class="ghost">◀ Variación anterior</button>
             <span id="histPos" class="muted mono"></span>
-            <button id="btnNext2" class="ghost">次の案 ▶</button>
+            <button id="btnNext2" class="ghost">Variación siguiente ▶</button>
           </div>
           <div class="pick-sets">
-            <label class="check"><input id="eExtra" class="extra-toggle" type="checkbox"><span>追加分の演出も使う<small>最初の公開版のあとに追加した約350の演出・配色セット12・書体6も、おまかせやシャッフルの候補にします（オフのときは最初の公開版の演出だけ）</small></span></label>
-            <label class="check"><input id="eWa" class="wa-toggle" type="checkbox" checked><span>和風の演出も使う<small>提灯・はがき・障子・扇・家紋・青海波・桜の花びらなどの和風グラフィック。オフにすると、おまかせやシャッフルで選ばれません</small></span></label>
-            <label class="check"><input class="typo-toggle" type="checkbox" checked><span>文字PV系の部品を使う<small>線・数字・字組みだけで見せる、文字PVらしい部品（約50）</small></span></label>
-            <label class="check"><input class="kinetic-toggle" type="checkbox" checked><span>キネティックの部品を使う<small>語ごとに動く・跳ねる・積み上がる、動き重視の部品（約50）</small></span></label>
-            <label class="check"><input class="horror-toggle" type="checkbox"><span>ホラーの演出も使う<small>不気味な雰囲気の部品（約50）と配色セット3。オンにすると、おまかせの雰囲気に「ホラー」が加わります</small></span></label>
-            <label class="check"><input class="unify-toggle" type="checkbox"><span>統一感</span></label>
-            <label class="check"><input class="typeset-toggle" type="checkbox"><span>文字整列</span></label>
+            <label class="check"><input id="eExtra" class="extra-toggle" type="checkbox"><span>Incluir efectos nuevos<small>Include about 350 more effects, 12 styles and 6 fonts in random picks. Off uses the original set.</small></span></label>
+            <label class="check"><input id="eWa" class="wa-toggle" type="checkbox" checked><span>Incluir motivos japoneses<small>Include Japanese motifs such as lanterns, postcards, shoji, fans, family crests, waves and cherry blossoms in random picks.</small></span></label>
+            <label class="check"><input class="typo-toggle" type="checkbox" checked><span>Usar componentes tipográficos<small>About 50 parts that work with lines, numbers and type alone, in the spirit of lyric videos</small></span></label>
+            <label class="check"><input class="kinetic-toggle" type="checkbox" checked><span>Usar componentes cinéticos<small>About 50 motion-first parts: words move, bounce and stack one by one</small></span></label>
+            <label class="check"><input class="horror-toggle" type="checkbox"><span>Incluir efectos de terror<small>About 50 eerie parts and 3 styles. When on, Randomize adds a Horror mood</small></span></label>
+            <label class="check"><input class="unify-toggle" type="checkbox"><span>Unified look</span></label>
+            <label class="check"><input class="typeset-toggle" type="checkbox"><span>Typesetting</span></label>
           </div>
         </div>
         <div class="easy-sec">
-          <h3>いまの案</h3>
+          <h3>Variación actual</h3>
           <div id="easyNow" class="now"></div>
         </div>
         <div class="easy-sec">
-          <h3>ここだけ変える</h3>
+          <h3>Cambiar solo esto</h3>
           <div class="easy-grid">
-            <button id="eStyle" title="スタイルだけ別のものに">スタイル</button>
-            <button id="ePalette" title="アクセント・ズレ色A/Bをランダムに">配色</button>
-            <button id="eMood" title="動き・グリッチ・使う手法の雰囲気だけ">雰囲気</button>
-            <button id="eCut" title="レイアウトと動きの組み合わせだけ">構成</button>
+            <button id="eStyle" title="Change the style only">Estilo</button>
+            <button id="ePalette" title="Randomize accent and offset colors">Paleta</button>
+            <button id="eMood" title="Change motion, glitch and technique mood">Ambiente</button>
+            <button id="eCut" title="Change the arrangement and motion only">Composición</button>
           </div>
         </div>
         <div class="easy-sec">
-          <h3>書き出し</h3>
+          <h3>Exportar</h3>
           <div class="fields">
-            <label class="field">画面比<select id="eAspect"><option value="16:9">16:9</option><option value="9:16">9:16 縦</option><option value="4:3">4:3</option><option value="3:4">3:4 縦</option><option value="1:1">1:1</option><option value="4:5">4:5 縦</option><option value="21:9">21:9</option></select></label>
-            <label class="field">解像度<select id="eRes"><option value="720">720p</option><option value="1080">1080p</option><option value="1440">1440p</option><option value="2160">4K</option></select></label>
-            <label class="field">fps<select id="eFps"><option>24</option><option>30</option><option>60</option></select></label>
-            <label class="field field-wide">背景<select id="eKey"><option value="off">通常（スタイルの背景）</option><option value="green">グリーンバック（合成用）</option><option value="black">ブラックバック（合成用）</option></select></label>
+            <label class="field">Relación de aspecto<select id="eAspect"><option value="16:9">16:9</option><option value="9:16">9:16 portrait</option><option value="4:3">4:3</option><option value="3:4">3:4 portrait</option><option value="1:1">1:1</option><option value="4:5">4:5 portrait</option><option value="21:9">21:9</option></select></label>
+            <label class="field">Resolución<select id="eRes"><option value="720">720p</option><option value="1080">1080p</option><option value="1440">1440p</option><option value="2160">4K</option></select></label>
+            <label class="field">FPS<select id="eFps"><option>24</option><option>30</option><option>60</option></select></label>
+            <label class="field field-wide">Fondo<select id="eKey"><option value="off">Normal (fondo del estilo)</option><option value="green">Fondo verde (composición)</option><option value="black">Fondo negro (composición)</option></select></label>
           </div>
-          <label class="check center-free"><input id="eCenter" class="center-toggle" type="checkbox"><span>中央を空ける（キャラクター用）<small>中央にキャラクターなどを重ねる前提で、文字と演出を横長の画面では左右、縦長の画面では上下に、行ごとに交互に置きます。背景と画面効果は全体のままです（プレビューには空ける範囲を点線で表示）</small></span></label>
-          <label class="row center-dir" hidden>縦長のとき<select class="centerDirSel" aria-label="縦長の画面での分け方"><option value="tb">上下に分ける</option><option value="lr">左右に分ける</option></select></label>
-          <div class="rng-row"><span class="rng-lab">書き出す範囲</span><select class="rngFrom" aria-label="書き出す範囲の最初の行"></select><span class="muted">〜</span><select class="rngTo" aria-label="書き出す範囲の最後の行"></select><span class="rngInfo muted mono"></span></div>
-          <div class="outbtns"><button id="eMP4" class="primary">MP4 を書き出す</button><button id="eMP4File" class="ghost mp4file" hidden title="保存先のファイルを先に選び、そこへ直接書き込みます。長い曲・1080p 以上でブラウザのメモリが足りずに失敗するときに使ってください（Chrome / Edge）">大きな動画用（ファイルに直接保存）</button><button id="eLRC" class="ghost" title="各行の開始時刻を付けた歌詞（.lrc）を書き出します。書き出す範囲を選んでいるときは、その行だけを動画の頭からの時刻で書き出します">LRC を書き出す</button></div>
-          <div class="outbtns out-png"><button id="ePNG" class="ghost">連番PNG（ZIP）</button><button id="ePNGA" class="ghost">透過PNG（ZIP・背景なし）</button><button id="ePNGL" class="ghost" title="後景（背景のグラフィックと歌詞の後ろの装飾）と前景（歌詞とその装飾・ゴースト）を、別々のフォルダ（back / front）に透過PNGで書き出します。画面全体の演出は両方にかかるので、前景を後景の上に重ねると通常の見た目になります">透過PNG 前景／後景（ZIP）</button></div>
-          <button class="terms-open linkish">書き出した動画の権利について</button>
+          <label class="check center-free"><input id="eCenter" class="center-toggle" type="checkbox"><span>Keep the centre free (for a character)<small>For a character or other footage in the middle: lyrics and their effects go to the left / right on wide frames and top / bottom on tall ones, alternating line by line. Backgrounds and screen effects still cover the whole frame (the preview outlines the free area with a dotted line)</small></span></label>
+          <label class="row center-dir" hidden>On tall frames<select class="centerDirSel" aria-label="Split on tall frames"><option value="tb">Top / bottom</option><option value="lr">Left / right</option></select></label>
+          <div class="rng-row"><span class="rng-lab">Export range</span><select class="rngFrom" aria-label="First line to export"></select><span class="muted">〜</span><select class="rngTo" aria-label="Last line to export"></select><span class="rngInfo muted mono"></span></div>
+          <div class="outbtns"><button id="eMP4" class="primary">Exportar MP4</button><button id="eMP4File" class="ghost mp4file" hidden title="Pick the file first; the video is written straight into it. Use this when long songs or 1080p and above fail because the browser runs out of memory (Chrome / Edge)">For large videos (save straight to a file)</button><button id="eLRC" class="ghost" title="Guarda la letra con la hora de inicio de cada línea (.lrc). Si eliges un rango de exportación, solo se guardan esas líneas con tiempos desde el inicio del video">Exportar LRC</button></div>
+          <div class="outbtns out-png"><button id="ePNG" class="ghost">Secuencia PNG (ZIP)</button><button id="ePNGA" class="ghost">PNG transparente (ZIP, sin fondo)</button><button id="ePNGL" class="ghost" title="Transparent PNGs in two folders: back/ (background graphic and the decorations behind the lyrics) and front/ (lyrics, their decorations and ghosts). Screen effects are applied to both, so front over back matches the normal look.">PNG transparente de primer plano y fondo (ZIP)</button></div>
+          <button class="terms-open linkish">Derechos de los videos exportados</button>
           <div class="exp-box" hidden>
-            <button class="exp-share primary" hidden>共有して保存</button>
+            <button class="exp-share primary" hidden>Share / save</button>
             <div class="progress"><i class="exp-bar"></i></div>
-            <div class="row" style="justify-content:space-between;margin-top:6px"><span class="exp-text muted mono">—</span><button class="exp-cancel ghost small">中止</button></div>
+            <div class="row" style="justify-content:space-between;margin-top:6px"><span class="exp-text muted mono">—</span><button class="exp-cancel ghost small">Cancelar</button></div>
           </div>
         </div>
       </div>
       <nav class="tabs" role="tablist">
-        <button role="tab" data-tab="style" aria-selected="true">スタイル</button>
-        <button role="tab" data-tab="fx" aria-selected="false">演出</button>
-        <button role="tab" data-tab="tech" aria-selected="false">手法</button>
-        <button role="tab" data-tab="out" aria-selected="false">書き出し</button>
+        <button role="tab" data-tab="style" aria-selected="true">Estilo</button>
+        <button role="tab" data-tab="fx" aria-selected="false">Efectos</button>
+        <button role="tab" data-tab="tech" aria-selected="false">Técnicas</button>
+        <button role="tab" data-tab="out" aria-selected="false">Exportar</button>
       </nav>
 
       <div class="tabpane" data-pane="style">
         <div id="styleGrid" class="style-grid"></div>
-        <h3>フォントの役割</h3>
+        <h3>Funciones tipográficas</h3>
         <div id="fontRoles"></div>
         <div class="row" style="margin-top:8px">
-          <input id="localFont" type="text" placeholder="PCのフォント名（例: 游明朝）" style="flex:1">
-          <button id="btnAddFont">追加</button>
+          <input id="localFont" type="text" placeholder="Nombre de una fuente instalada (p. ej., Arial)" style="flex:1">
+          <button id="btnAddFont">Add</button>
         </div>
-        <div class="row" style="margin-top:8px"><label class="file">フォントファイル（.ttf/.otf）<input id="fontFile" type="file" accept=".ttf,.otf,.woff,.woff2"></label></div>
-        <h3>アクセント・ズレ色</h3>
-        <label class="check"><input id="accentOn" type="checkbox"><span>自分の色で上書き<small>全シーンに適用。背景に合わせて明るさを自動調整します</small></span></label>
+        <div class="row" style="margin-top:8px"><label class="file">Archivo de fuente (.ttf/.otf)<input id="fontFile" type="file" accept=".ttf,.otf,.woff,.woff2"></label></div>
+        <h3>Colores de acento y desplazamiento</h3>
+        <label class="check"><input id="accentOn" type="checkbox"><span>Usar colores personalizados<small>Applies to every scene. Brightness adapts to the background.</small></span></label>
         <div class="color-row" id="colorRowAccent"></div>
         <div class="row" style="margin-top:10px">
-          <button id="btnRandPalette" class="accent">ランダムに配色</button>
+          <button id="btnRandPalette" class="accent">Aleatorizar paleta</button>
           <div id="paletteSwatch" class="swatches" aria-hidden="true"></div>
         </div>
-        <h3>背景・文字色</h3>
-        <label class="check"><input id="colorOn" type="checkbox"><span>メインの背景と文字を自分の色にする</span></label>
+        <h3>Colores de fondo y texto</h3>
+        <label class="check"><input id="colorOn" type="checkbox"><span>Use custom background and text colors</span></label>
         <div class="color-row" id="colorRow"></div>
       </div>
 
       <div class="tabpane" data-pane="fx" hidden>
         <div class="unify-box">
-          <label class="check"><input class="unify-toggle" type="checkbox"><span>統一感</span></label>
-          <label class="check"><input class="typeset-toggle" type="checkbox"><span>文字整列</span></label>
+          <label class="check"><input class="unify-toggle" type="checkbox"><span>Unified look</span></label>
+          <label class="check"><input class="typeset-toggle" type="checkbox"><span>Typesetting</span></label>
         </div>
         <div id="fxSliders"></div>
         <div class="row" style="margin-top:6px">
-          <label class="row" style="gap:6px"><input id="fxFlash" type="checkbox"> フラッシュ</label>
-          <label class="row" style="gap:6px">コマ打ち <select id="fxKoma" title="動きを何枚/秒で描くか（出力fpsとは別）"><option value="0">フル（出力fpsのまま）</option><option value="12">2コマ打ち（12枚/秒）</option><option value="8">3コマ打ち（8枚/秒）</option></select></label>
+          <label class="row" style="gap:6px"><input id="fxFlash" type="checkbox"> Flash</label>
+          <label class="row" style="gap:6px">Frame stepping <select id="fxKoma" title="Motion drawings per second (independent of export FPS)"><option value="0">Full (export FPS)</option><option value="12">On twos (12 drawings/s)</option><option value="8">On threes (8 drawings/s)</option></select></label>
         </div>
         <div class="row" style="margin-top:6px">
-          <label class="row" style="gap:6px" title="レイアウトや装飾が添える「No.01」「#03」のような数字を描きません（歌詞に含まれる数字はそのまま）"><input id="fxHideNo" type="checkbox"> 飾りの数字を消す</label>
-          <label class="row" style="gap:6px" title="レイアウトや装飾が添える「00:12.34」のような時刻を描きません（歌詞に含まれる時刻はそのまま）"><input id="fxHideTime" type="checkbox"> 飾りの時刻を消す</label>
+          <label class="row" style="gap:6px" title="Oculta los números añadidos por diseños y adornos, como «N.º 01» o «#03» (los números de la letra se conservan)"><input id="fxHideNo" type="checkbox"> Ocultar números decorativos</label>
+          <label class="row" style="gap:6px" title="Oculta las horas añadidas por diseños y adornos, como «00:12.34» (las horas de la letra se conservan)"><input id="fxHideTime" type="checkbox"> Ocultar horas decorativas</label>
         </div>
         <div class="fields" style="margin-top:12px">
-          <label class="field">HUD<select id="fxHud"><option value="auto">スタイル次第</option><option value="on">常に表示</option><option value="off">表示しない</option></select></label>
-          <label class="field">シード<input id="seed" type="number" step="1"></label>
-          <label class="field">&nbsp;<button id="btnSeed" class="ghost">新しいシード</button></label>
+          <label class="field">HUD<select id="fxHud"><option value="auto">Auto (by style)</option><option value="on">Always show</option><option value="off">Hide</option></select></label>
+          <label class="field">Semilla<input id="seed" type="number" step="1"></label>
+          <label class="field">&nbsp;<button id="btnSeed" class="ghost">Nueva semilla</button></label>
         </div>
-        <p class="note">同じシードなら同じ構成になります。行ごとの「再抽選」「ロック」は左の行リストから。</p>
+        <p class="note">The same seed produces the same arrangement. Reroll or lock individual lines in the list on the left.</p>
       </div>
 
       <div class="tabpane" data-pane="tech" hidden>
         <div class="pick-sets">
-          <label class="check"><input id="tExtra" class="extra-toggle" type="checkbox"><span>追加分の演出も使う<small>「追加」印の手法・スタイル・書体。オフのときは、おまかせやシャッフルで最初の公開版の演出だけを使います</small></span></label>
-          <label class="check"><input id="tWa" class="wa-toggle" type="checkbox" checked><span>和風の演出も使う<small>「和」印の手法とスタイル。オフにすると、おまかせやシャッフルでは選ばれません（追加分の判定のあとに適用。行ごとに手動で指定した場合は使えます）</small></span></label>
-          <label class="check"><input class="typo-toggle" type="checkbox" checked><span>文字PV系の部品を使う<small>「文」印の手法。オフにすると、おまかせやシャッフルでは選ばれません</small></span></label>
-          <label class="check"><input class="kinetic-toggle" type="checkbox" checked><span>キネティックの部品を使う<small>「キ」印の手法。オフにすると、おまかせやシャッフルでは選ばれません</small></span></label>
-          <label class="check"><input class="horror-toggle" type="checkbox"><span>ホラーの演出も使う<small>「ホ」印の手法とスタイル。おまかせでは雰囲気が「ホラー」のときだけ使います</small></span></label>
+          <label class="check"><input id="tExtra" class="extra-toggle" type="checkbox"><span>Incluir efectos nuevos<small>Include techniques, styles and fonts marked New in automatic picks.</small></span></label>
+          <label class="check"><input id="tWa" class="wa-toggle" type="checkbox" checked><span>Incluir motivos japoneses<small>Include techniques and styles marked JP in automatic picks. Manual selections remain available.</small></span></label>
+          <label class="check"><input class="typo-toggle" type="checkbox" checked><span>Usar componentes tipográficos<small>Techniques marked T. When off, Randomize and Shuffle skip them</small></span></label>
+          <label class="check"><input class="kinetic-toggle" type="checkbox" checked><span>Usar componentes cinéticos<small>Techniques marked K. When off, Randomize and Shuffle skip them</small></span></label>
+          <label class="check"><input class="horror-toggle" type="checkbox"><span>Incluir efectos de terror<small>Techniques and styles marked H. Randomize uses them only in the Horror mood</small></span></label>
         </div>
-        <div class="row" style="margin-bottom:10px"><input id="techFilter" type="text" placeholder="手法を名前で絞り込み" style="flex:1" aria-label="手法を名前で絞り込み"><span id="techTotal" class="muted mono"></span></div>
-        <p class="note">画面に見えているプレビューは自動でループします。</p>
+        <div class="row" style="margin-bottom:10px"><input id="techFilter" type="text" placeholder="Filtrar técnicas por nombre" style="flex:1" aria-label="Filtrar técnicas por nombre"><span id="techTotal" class="muted mono"></span></div>
+        <p class="note">Las vistas previas en pantalla se repiten automáticamente.</p>
         <div id="techLists"></div>
       </div>
 
       <div class="tabpane" data-pane="out" hidden>
         <div class="fields">
-          <label class="field">画面比<select id="outAspect"><option value="16:9">16:9</option><option value="9:16">9:16 縦</option><option value="4:3">4:3</option><option value="3:4">3:4 縦</option><option value="1:1">1:1</option><option value="4:5">4:5 縦</option><option value="21:9">21:9</option></select></label>
-          <label class="field">解像度<select id="outRes"><option value="720">720p</option><option value="1080">1080p</option><option value="1440">1440p</option><option value="2160">4K</option></select></label>
-          <label class="field">fps<select id="outFps"><option>24</option><option>30</option><option>60</option></select></label>
-          <label class="field">画質<select id="outQuality"><option value="standard">標準</option><option value="high">高</option><option value="max">最高</option></select></label>
-          <label class="field field-wide">背景<select id="outKey"><option value="off">通常（スタイルの背景）</option><option value="green">グリーンバック（合成用）</option><option value="black">ブラックバック（合成用）</option></select></label>
+          <label class="field">Relación de aspecto<select id="outAspect"><option value="16:9">16:9</option><option value="9:16">9:16 portrait</option><option value="4:3">4:3</option><option value="3:4">3:4 portrait</option><option value="1:1">1:1</option><option value="4:5">4:5 portrait</option><option value="21:9">21:9</option></select></label>
+          <label class="field">Resolución<select id="outRes"><option value="720">720p</option><option value="1080">1080p</option><option value="1440">1440p</option><option value="2160">4K</option></select></label>
+          <label class="field">FPS<select id="outFps"><option>24</option><option>30</option><option>60</option></select></label>
+          <label class="field">Calidad<select id="outQuality"><option value="standard">Estándar</option><option value="high">Alta</option><option value="max">Máxima</option></select></label>
+          <label class="field field-wide">Fondo<select id="outKey"><option value="off">Normal (fondo del estilo)</option><option value="green">Fondo verde (composición)</option><option value="black">Fondo negro (composición)</option></select></label>
         </div>
-        <p class="note key-note">グリーンバック／ブラックバックにすると、白い文字と演出だけを単色の背景の上に描きます（背景の模様・紙の質感・粒子・周辺減光は入りません）。プレビューにもそのまま反映されます。グリーンバックは動画編集ソフトのクロマキーで、ブラックバックは「スクリーン」合成や輝度キーで抜いて、別の映像の上に重ねられます。</p>
-        <label class="check center-free"><input id="outCenter" class="center-toggle" type="checkbox"><span>中央を空ける（キャラクター用）<small>中央にキャラクターなどを重ねる前提で、文字と演出を横長の画面では左右、縦長の画面では上下に、行ごとに交互に置きます。背景と画面効果は全体のままです（プレビューには空ける範囲を点線で表示）</small></span></label>
-          <label class="row center-dir" hidden>縦長のとき<select class="centerDirSel" aria-label="縦長の画面での分け方"><option value="tb">上下に分ける</option><option value="lr">左右に分ける</option></select></label>
-        <label class="row" style="gap:6px;margin-top:10px"><input id="outAudio" type="checkbox" checked> 曲を動画に含める</label>
-        <div class="rng-row"><span class="rng-lab">書き出す範囲</span><select class="rngFrom" aria-label="書き出す範囲の最初の行"></select><span class="muted">〜</span><select class="rngTo" aria-label="書き出す範囲の最後の行"></select><span class="rngInfo muted mono"></span></div>
+        <p class="note key-note">Green screen and black background render white text and effects over a solid color, without background patterns, paper texture, particles or vignette. The preview shows the export. Use a chroma key for green or Screen blending / a luma key for black to composite over footage.</p>
+        <label class="check center-free"><input id="outCenter" class="center-toggle" type="checkbox"><span>Keep the centre free (for a character)<small>For a character or other footage in the middle: lyrics and their effects go to the left / right on wide frames and top / bottom on tall ones, alternating line by line. Backgrounds and screen effects still cover the whole frame (the preview outlines the free area with a dotted line)</small></span></label>
+          <label class="row center-dir" hidden>On tall frames<select class="centerDirSel" aria-label="Split on tall frames"><option value="tb">Top / bottom</option><option value="lr">Left / right</option></select></label>
+        <label class="row" style="gap:6px;margin-top:10px"><input id="outAudio" type="checkbox" checked> Incluir audio en el video</label>
+        <div class="rng-row"><span class="rng-lab">Export range</span><select class="rngFrom" aria-label="First line to export"></select><span class="muted">〜</span><select class="rngTo" aria-label="Last line to export"></select><span class="rngInfo muted mono"></span></div>
         <div class="outbtns">
-          <button id="btnMP4" class="primary">MP4 を書き出す</button>
-          <button id="btnMP4File" class="mp4file" hidden title="保存先のファイルを先に選び、そこへ直接書き込みます。長い曲・1080p 以上でブラウザのメモリが足りずに失敗するときに使ってください（Chrome / Edge）">MP4（大きな動画用・ファイルに直接保存）</button>
-          <button id="btnPNG">連番PNG（ZIP）</button>
-          <button id="btnPNGA">透過PNG（ZIP・背景なし）</button>
-          <button id="btnLRC" title="各行の開始時刻を付けた歌詞（.lrc）を書き出します。書き出す範囲を選んでいるときは、その行だけを動画の頭からの時刻で書き出します">歌詞（LRC）</button>
-          <button id="btnPNGL" title="後景（背景のグラフィックと歌詞の後ろの装飾）と前景（歌詞とその装飾・ゴースト）を、別々のフォルダ（back / front）に透過PNGで書き出します。画面全体の演出は両方にかかるので、前景を後景の上に重ねると通常の見た目になります">透過PNG 前景／後景（ZIP）</button>
+          <button id="btnMP4" class="primary">Exportar MP4</button>
+          <button id="btnMP4File" class="mp4file" hidden title="Pick the file first; the video is written straight into it. Use this when long songs or 1080p and above fail because the browser runs out of memory (Chrome / Edge)">MP4 (large videos, save straight to a file)</button>
+          <button id="btnPNG">Secuencia PNG (ZIP)</button>
+          <button id="btnPNGA">PNG transparente (ZIP, sin fondo)</button>
+          <button id="btnLRC" title="Guarda la letra con la hora de inicio de cada línea (.lrc). Si eliges un rango de exportación, solo se guardan esas líneas con tiempos desde el inicio del video">Letra (LRC)</button>
+          <button id="btnPNGL" title="Transparent PNGs in two folders: back/ (background graphic and the decorations behind the lyrics) and front/ (lyrics, their decorations and ghosts). Screen effects are applied to both, so front over back matches the normal look.">PNG transparente de primer plano y fondo (ZIP)</button>
         </div>
         <div class="exp-box" hidden style="margin-top:12px">
-          <button class="exp-share primary" hidden>共有して保存</button>
+          <button class="exp-share primary" hidden>Share / save</button>
           <div class="progress"><i class="exp-bar"></i></div>
-          <div class="row" style="justify-content:space-between;margin-top:6px"><span class="exp-text muted mono">—</span><button class="exp-cancel ghost small">中止</button></div>
+          <div class="row" style="justify-content:space-between;margin-top:6px"><span class="exp-text muted mono">—</span><button class="exp-cancel ghost small">Cancelar</button></div>
         </div>
-        <button class="terms-open linkish" style="margin-top:10px">書き出した動画・画像の権利とライセンスについて</button>
-        <p class="note" id="codecNote">書き出しはこのブラウザの中で行われます（Chrome / Edge 推奨）。</p>
+        <button class="terms-open linkish" style="margin-top:10px">Rights and licenses for exported videos and images</button>
+        <p class="note" id="codecNote">La exportación se realiza en este navegador (se recomienda Chrome o Edge).</p>
       </div>
     </section>
   </main>
@@ -813,33 +814,33 @@ button:hover { border-color: #64748b; }
 
 <dialog id="resetDlg" class="terms" aria-labelledby="resetTitle">
   <form method="dialog">
-    <h2 id="resetTitle">初期化</h2>
-    <p>次のものをすべて消して、最初の状態に戻します。<strong>元に戻すことはできません。</strong></p>
+    <h2 id="resetTitle">Reset</h2>
+    <p>This clears everything below and starts over. <strong>It cannot be undone.</strong></p>
     <ul class="reset-list">
-      <li>歌詞・曲名・アーティスト</li>
-      <li>読み込んだ曲（このブラウザに残していた分も）</li>
-      <li>タイミング・行ごとの指定・書き出す範囲</li>
-      <li>スタイル・演出・配色・書体などの設定</li>
-      <li>案の履歴（◀ ▶）と、歌詞・タイミングの「元に戻す」の履歴</li>
+      <li>Lyrics, song title and artist</li>
+      <li>The loaded song (including the copy kept in this browser)</li>
+      <li>Timing, per-line settings and export range</li>
+      <li>Style, motion, palette, fonts and other settings</li>
+      <li>Variation history (◀ ▶) and the lyrics / timing undo history</li>
     </ul>
-    <p class="terms-sub">表示モード（かんたん／詳細）・プレビューの音量・画面の言語はそのままです。保存したプロジェクトファイル（.json）も消えません。</p>
-    <div class="terms-foot"><span></span><span class="row"><button value="cancel" class="ghost">やめる</button><button value="reset" class="danger">初期化する</button></span></div>
+    <p class="terms-sub">Simple / Advanced mode, preview volume and the interface language stay as they are. Saved project files (.json) are not affected.</p>
+    <div class="terms-foot"><span></span><span class="row"><button value="cancel" class="ghost">Cancel</button><button value="reset" class="danger">Reset</button></span></div>
   </form>
 </dialog>
 <dialog id="termsDlg" class="terms" aria-labelledby="termsTitle">
   <form method="dialog">
-    <h2 id="termsTitle">利用について</h2>
+    <h2 id="termsTitle">Acerca de / derechos</h2>
     <div class="terms-main">
-      <p class="terms-big">このツールで作った<strong>動画や画像（出力物）の権利は、作った人</strong>に帰属します。</p>
-      <p class="terms-sub">※ 使った歌詞や曲の権利は、それぞれの権利者に帰属します。</p>
+      <p class="terms-big">You own the<strong>videos and images you create</strong>.</p>
+      <p class="terms-sub">Lyrics and music remain the property of their respective rights holders.</p>
     </div>
-    <p>ツール本体は <strong>MIT ライセンス</strong>で公開しています。詳細なライセンスはこちら：</p>
+    <p>The tool is released under the <strong>MIT license</strong>. See the license at:</p>
     <p><a href="https://github.com/852wa/JIZURA" target="_blank" rel="noopener">https://github.com/852wa/JIZURA</a></p>
-    <p class="muted terms-note">入力した歌詞や曲は、このブラウザの中だけで処理され、サーバーには送信されません。</p>
-    <details class="terms-oss"><summary>使用しているオープンソース</summary>
-      <p>MP4 書き出し：mp4-muxer（MIT License）<br>フォント：Google Fonts 配布の各書体（SIL Open Font License 1.1）</p>
+    <p class="muted terms-note">La letra y el audio se procesan solo en este navegador y no se envían a ningún servidor.</p>
+    <details class="terms-oss"><summary>Open source software</summary>
+      <p>MP4 export: mp4-muxer（MIT License）<br>Fonts: Google Fonts typefaces（SIL Open Font License 1.1）</p>
     </details>
-    <div class="terms-foot"><span class="muted mono">© 2026 hakoniwa · MIT</span><button value="close" class="primary" autofocus>閉じる</button></div>
+    <div class="terms-foot"><span class="muted mono">© 2026 hakoniwa · MIT</span><button value="close" class="primary" autofocus>Cerrar</button></div>
   </form>
 </dialog>
 
@@ -5603,7 +5604,7 @@ J.lrcText = (project, lines, range) => {
   for (let i = from; i <= to && i < parsed.lines.length; i++) {
     const L = parsed.lines[i];
     let txt = clean(rows[L.src]);
-    if (L.interlude && !/^\[/.test(txt)) txt = '[間奏]';
+    if (L.interlude && !/^\[/.test(txt)) txt = '[interludio]';
     out.push(stamp(tm.starts[i] - t0) + txt);
   }
   return out.join('\n') + '\n';
@@ -5634,22 +5635,22 @@ J.exportMP4 = async (o) => {
   const [w, h] = J.outputSize(project);
   const fps = plan.fps, bitrate = J.videoBitrate(w, h, fps, quality);
   const attempts = await J.videoAttempts(w, h, fps, bitrate);
-  if (!attempts.length) throw new Error('このブラウザは動画エンコード（WebCodecs）に対応していません。Chrome か Edge の最新版で開いてください。');
+  if (!attempts.length) throw new Error('Video encoding (WebCodecs) is unavailable. Open in the latest Chrome or Edge.');
   const tried = [];
   for (let k = 0; k < attempts.length; k++) {
     const vc = attempts[k];
     try {
       if (file && k > 0) { await file.seek(0); await file.truncate(0); }
-      const r = await encodeMP4(Object.assign({}, o, { w, h, vc, note: k > 0 ? `（${vc.label}・ソフトウェアで再試行 ${k}）` : '' }));
+      const r = await encodeMP4(Object.assign({}, o, { w, h, vc, note: k > 0 ? ` (${vc.label}, retry in software ${k})` : '' }));
       r.tried = tried; return r;
     } catch (e) {
-      if (signal && signal.aborted) throw new Error('キャンセルしました');
+      if (signal && signal.aborted) throw new Error('Se canceló');
       if (e && e.jzFatal) throw e;
       tried.push(`${vc.label}/${vc.hw}: ${e && e.message ? e.message : e}`);
       console.warn('MP4 export attempt failed', vc.codec, vc.hw, e);
     }
   }
-  const err = new Error('MP4 を書き出せませんでした。' + (file ? '' : '「大きな動画用（ファイルに直接保存）」か、') + '解像度・fps・画質を下げて試してください。詳細：' + tried.join(' ／ '));
+  const err = new Error('No se pudo exportar el MP4.' + (file ? '' : 'use “For large videos (save straight to a file)”, or ') + 'Prueba a reducir la resolución, los FPS o la calidad. Más información: ' + tried.join(' ／ '));
   err.detail = tried; throw err;
 };
 async function encodeMP4({ plan, project, audio, onProgress, signal, range, file, w, h, vc, note }) {
@@ -5675,27 +5676,27 @@ async function encodeMP4({ plan, project, audio, onProgress, signal, range, file
   const closeEnc = () => { try { if (venc.state !== 'closed') venc.close(); } catch (e) {} };
   try {
     for (let i = 0; i < total; i++) {
-      if (signal && signal.aborted) { closeEnc(); throw new Error('キャンセルしました'); }
+      if (signal && signal.aborted) { closeEnc(); throw new Error('Se canceló'); }
       if (err) throw err;
-      if (venc.state === 'closed') throw new Error('エンコーダーが停止しました');
+      if (venc.state === 'closed') throw new Error('El codificador se detuvo');
       R.frame(ctx, plan, span.t0 + i / fps, { scale });
       const vf = new VideoFrame(canvas, { timestamp: Math.round(i * 1e6 / fps), duration: Math.round(1e6 / fps) });
       try { venc.encode(vf, { keyFrame: i % (fps * 2) === 0 }); } finally { vf.close(); }
       let spins = 0;
       // (time in the background doesn't count: a phone pauses the encoder while the page is hidden)
-      while (venc.encodeQueueSize > 4 && !err) { await new Promise(r => setTimeout(r, 2)); if (!document.hidden && ++spins > 15000) throw new Error('エンコーダーが応答しません'); }
+      while (venc.encodeQueueSize > 4 && !err) { await new Promise(r => setTimeout(r, 2)); if (!document.hidden && ++spins > 15000) throw new Error('El codificador dejó de responder'); }
       // an encoder that accepts frames but never returns any has failed silently (seen with some GPU drivers)
-      if (i === Math.min(total - 1, fps * 3) && outFrames === 0) { await venc.flush(); if (!outFrames) throw new Error('エンコーダーが出力を返しません'); }
-      if (i % 3 === 0) { onProgress && onProgress(i / total, `フレーム ${i + 1}/${total}${note || ''}`); await new Promise(r => setTimeout(r, 0)); }
+      if (i === Math.min(total - 1, fps * 3) && outFrames === 0) { await venc.flush(); if (!outFrames) throw new Error('El codificador no devolvió ningún resultado'); }
+      if (i % 3 === 0) { onProgress && onProgress(i / total, `Frame ${i + 1}/${total}${note || ''}`); await new Promise(r => setTimeout(r, 0)); }
     }
     await venc.flush();
     if (err) throw err;
   } catch (e) { closeEnc(); throw e; }
   finally { J.glyphs.maxRes = prevRes; }
   closeEnc();
-  if (outFrames < total * 0.98) throw new Error(`動画のフレームが足りません（${outFrames}/${total}）`);
+  if (outFrames < total * 0.98) throw new Error(`Frames are missing (${outFrames}/${total})`);
   if (ac) {
-    onProgress && onProgress(0.99, '音声をエンコード中');
+    onProgress && onProgress(0.99, 'Codificando audio');
     const rs = await resample(audio.buffer, ac.sr, span.dur, span.t0);
     const chn = rs.numberOfChannels;
     let aChunks = 0, aEnd = 0, aErr = null;
@@ -5713,22 +5714,22 @@ async function encodeMP4({ plan, project, audio, onProgress, signal, range, file
     }
     await aenc.flush(); aenc.close();
     const fatal = m => { const e = new Error(m); e.jzFatal = true; return e; };    // audio problems: another video encoder won't help
-    if (aErr) throw fatal('音声のエンコードに失敗しました: ' + (aErr.message || aErr));
+    if (aErr) throw fatal('No se pudo codificar el audio: ' + (aErr.message || aErr));
     // the encoder must have produced the whole soundtrack — otherwise report it instead of writing a silent file
-    if (!aChunks || aEnd < (Math.min(span.dur, audio.buffer.duration - span.t0) - 0.5) * 1e6) throw fatal('音声のエンコードが途中で止まりました（' + aChunks + '）。もう一度書き出してください');
+    if (!aChunks || aEnd < (Math.min(span.dur, audio.buffer.duration - span.t0) - 0.5) * 1e6) throw fatal('Audio encoding stopped partway (' + aChunks + '). Please export again');
   }
-  onProgress && onProgress(0.995, 'ファイルを仕上げ中');
+  onProgress && onProgress(0.995, 'Finalizando el archivo');
   muxer.finalize();
   if (file) await file.close();
-  onProgress && onProgress(1, '完了');
+  onProgress && onProgress(1, 'Listo');
   const size = file ? null : store.end;
-  return { blob: file ? null : store.blob('video/mp4'), size, codec: vc.label + (vc.hw === 'prefer-software' ? '（ソフトウェア）' : ''), audio: ac ? ac.mux : null, audioWanted: !!(audio && audio.buffer && project.includeAudio !== false), width: w, height: h, toFile: !!file };
+  return { blob: file ? null : store.blob('video/mp4'), size, codec: vc.label + (vc.hw === 'prefer-software' ? ' (software)' : ''), audio: ac ? ac.mux : null, audioWanted: !!(audio && audio.buffer && project.includeAudio !== false), width: w, height: h, toFile: !!file };
 }
 
 /* ---------- PNG sequence as ZIP (store, no compression) ---------- */
 const CRC = (() => { const t = new Uint32Array(256); for (let n = 0; n < 256; n++) { let c = n; for (let k = 0; k < 8; k++) c = c & 1 ? 0xedb88320 ^ (c >>> 1) : c >>> 1; t[n] = c >>> 0; } return t; })();
 const crc32 = (u8) => { let c = 0xffffffff; for (let i = 0; i < u8.length; i++) c = CRC[(c ^ u8[i]) & 255] ^ (c >>> 8); return (c ^ 0xffffffff) >>> 0; };
-const ZIP_TOO_BIG = 'ZIP が大きくなりすぎます（65,535 ファイル・4GB まで）。書き出す範囲を狭めるか、解像度を下げてください';
+const ZIP_TOO_BIG = 'The ZIP would be too large (65,535 files / 4 GB at most). Choose a shorter export range or a lower resolution';
 class ZipWriter {
   constructor() { this.parts = []; this.central = []; this.offset = 0; }
   add(name, u8) {
@@ -5772,7 +5773,7 @@ J.exportPNGZip = async ({ plan, project, transparent, layers, onProgress, signal
   const zip = new ZipWriter();
   const scale = w / plan.W, prefix = J.fileBaseName(project);
   for (let i = 0; i < total; i += every) {
-    if (signal && signal.aborted) throw new Error('キャンセルしました');
+    if (signal && signal.aborted) throw new Error('Se canceló');
     const name = `${prefix}_${String(i).padStart(5, '0')}.png`;
     for (const layer of layers ? ['back', 'front'] : [null]) {
       R.frame(ctx, plan, span.t0 + i / fps, { scale, transparent: transparent || !!layers, layer });
@@ -5781,7 +5782,7 @@ J.exportPNGZip = async ({ plan, project, transparent, layers, onProgress, signal
     }
     onProgress && onProgress(i / total, `PNG ${i + 1}/${total}`);
   }
-  onProgress && onProgress(1, '完了');
+  onProgress && onProgress(1, 'Listo');
   return zip.finish();
 };
 
@@ -17573,7 +17574,6 @@ reg('hrDoorGap', {
         const w = m.w + size * 1.6, x0 = cx - w / 2, x1 = cx + w / 2;
         env.line([[x0, cy - g / 2], [x1, cy - g / 2]], L, Math.max(1, size * 0.02), rimA * 0.6, false);
         env.line([[x0, cy + g / 2], [x1, cy + g / 2]], L, Math.max(1, size * 0.02), rimA, false);
-        
       }
     }
     return bb;
@@ -36555,6 +36555,257 @@ J.exportCompleteMP4 = async o => {
   J.ballad = { layer, dataOf, write, themeOf, normalize, generate, keyOf, apply, capsOf, unitKey, unitSignature };
 })();
 
+/* English labels are applied after all expression packs register, before the editor starts.
+   Internal IDs and project JSON remain language independent. */
+(() => {
+  'use strict';
+  const titles = {
+    layout: {
+      vcols: 'Vertical text', marquee: 'Scrolling banner', tile: 'Tiled text',
+      huge: 'Oversized text', gloss: 'Annotation', diag: 'Diagonal band',
+      stack: 'Echo stack', lowerThird: 'Lower third', corners: 'Opposite corners',
+      arcTop: 'Rainbow arc', gridCells: 'Grid cells', dropCap: 'Drop cap',
+      frameBox: 'Picture frame', subtitleBar: 'Subtitle bar',
+      sideways: 'Sideways text', edgeFrame: 'Edge frame', hanko: 'Signature seal',
+      genkou: 'Manuscript paper', panels: 'Comic panels', ruler: 'Dimension lines',
+      rain: 'Letter rain', bounceLine: 'Bouncing line', crossBands: 'Crossing bands',
+      stickerBomb: 'Sticker collage', credits: 'End credits',
+      columnsBig: 'Contrasting columns', circleWords: 'Concentric words',
+      typeSpecimen: 'Type specimen', kanjiFocus: 'Character focus',
+      halfVertical: 'Mixed vertical type', magazine: 'Magazine spread',
+      headlineDeck: 'Headline and deck', proofread: 'Proof sheet',
+      ema: 'Ema wish plaque', ransom: 'Cutout letters', vinyl: 'Vinyl record',
+      bookSpine: 'Book spine', stampSheet: 'Stamp sheet',
+      chochin: 'Paper lantern', noren: 'Noren curtain',
+      tanzaku: 'Wish strip', omikuji: 'Fortune slip',
+      kakejiku: 'Hanging scroll', shoji: 'Shoji screen',
+      clapper: 'Clapperboard', karuta: 'Karuta card',
+      flipCards: 'Flipping cards', pile: 'Letter pile', balloons: 'Letter balloons',
+      tiles: 'Letter tiles', bulbs: 'Marquee bulbs', ledScroll: 'LED ticker',
+      crowdBubbles: 'Speech bubble crowd', wordSearch: 'Word search',
+      shadowPlay: 'Shadow puppets', kaleido: 'Kaleidoscope',
+      fisheye: 'Fisheye lens', wall: 'Perspective wall',
+      sliceStack: 'Sliced layers', maskReveal: 'Text window',
+      halftoneBig: 'Oversized halftone text'
+    },
+    enter: {
+      assemble: 'Break apart and assemble', riseMask: 'Reveal from below',
+      dropMask: 'Reveal from above', slideL: 'Slide from left', slideR: 'Slide from right',
+      slideWhole: 'Slide in together', flipX: 'Flip on vertical axis',
+      flipY: 'Flip on horizontal axis', strokeDraw: 'Draw outlines, then fill',
+      outlineFill: 'Outline to fill', splitJoin: 'Join from top and bottom',
+      vSlice: 'Vertical slices', diagWipe: 'Diagonal wipe',
+      randomOrder: 'Random letter order', bounceBig: 'Big bounce',
+      squashDrop: 'Squash landing', echoIn: 'Echoes converge',
+      trackIn: 'Tighten letter spacing', trackOut: 'Expand letter spacing',
+      blurStagger: 'Staggered blur', fadeStagger: 'Letter by letter fade',
+      spiralIn: 'Spiral assembly', zoomOut: 'Oversized to normal',
+      cursorSweep: 'Cursor sweep', rockSettle: 'Wobble to rest',
+      snapRail: 'Snap into alignment', fanOpen: 'Folding fan opens',
+      stickerPeel: 'Apply sticker', crumple: 'Uncrumple',
+      noteUnfold: 'Unfold letter', tornJoin: 'Join torn pieces',
+      splitFlap: 'Split flap display', crtOn: 'CRT powers on',
+      odometer: 'Rolling number drum', matrixRain: 'Data rain',
+      brushReveal: 'Brush reveal', quarters: 'Converge from four sides',
+      printRegister: 'Color plates align', echoCount: 'Count in',
+      liquidFill: 'Liquid rises', strokeOrder: 'Stroke by stroke',
+      shadowFirst: 'Shadow first', tokoroten: 'Extruded noodles'
+    },
+    hold: {
+      still: 'Still', breathe: 'Breathe', glitchtick: 'Glitch tick',
+      colorRun: 'Traveling color', trackBreathe: 'Breathing letter spacing',
+      beatHop: 'Hop to the beat', hWave: 'Horizontal wave',
+      orbitSmall: 'Small orbit', scanBand: 'Scanning band',
+      noiseDrift: 'Drifting noise', zoomSlow: 'Slow push',
+      stretchPulse: 'Stretch to the beat', glitchJump: 'Occasional glitch jump',
+      echoTrail: 'Echo trail', glowFlicker: 'Flickering glow',
+      windGust: 'Wind gust', eqBounce: 'Audio level bounce',
+      flashBox: 'Invert to the beat', glintSweep: 'Passing highlight',
+      flipSwap: 'Occasional flip', shadowSway: 'Swaying shadow',
+      typeRattle: 'Typewriter rattle', focusRack: 'Rack focus',
+      pluckString: 'Plucked string'
+    },
+    exit: {
+      fall: 'Crumble and fall', drift: 'Drift away', sinkMask: 'Sink out',
+      riseOut: 'Rise out', slideOutL: 'Slide left', slideOutR: 'Slide right',
+      flipOutX: 'Doors close', flipOutY: 'Flip down',
+      trackOutWide: 'Spread letter spacing', collapse: 'Collapse inward',
+      zoomThrough: 'Zoom through', zoomFar: 'Recede into distance',
+      spinOut: 'Spin away', blurOutStagger: 'Blur letters in sequence',
+      undraw: 'Return to outlines', outlineOut: 'Fill fades to outline',
+      irisClose: 'Iris closes', splitApart: 'Split top and bottom',
+      vSliceDrop: 'Vertical slices fall', dissolve: 'Crumble away',
+      scrambleOut: 'Become symbols', glitchDissolve: 'Glitch into blocks',
+      gravity: 'Fall with gravity', burn: 'Burn away',
+      sweepCover: 'Covered by a bar', shatterLite: 'Shatter into quarters',
+      peelOff: 'Peel off sticker', crumpleOut: 'Crumple and toss',
+      tearOut: 'Tear away', scorchOut: 'Scorch away',
+      overexposeOut: 'Blow out to white', scanOut: 'Scanline erase',
+      halftoneOut: 'Dissolve to halftone', eraserOut: 'Chalkboard erase',
+      vacuumOut: 'Vacuum to a point', sandOut: 'Scatter as sand',
+      hingeOut: 'Loose hinge', rocketOff: 'Rocket away',
+      balloonOff: 'Float off like a balloon', deflateOut: 'Deflate and fly',
+      glassBreak: 'Break like glass', clapShut: 'Close at center',
+      lampOff: 'Lights out', matrixOut: 'Digital rain',
+      tornadoOut: 'Tornado', snakeOut: 'Leave in a line',
+      flutterOut: 'Flutter down', fanClose: 'Folding fan closes',
+      rgbSplitOut: 'Split into RGB', shockOut: 'Shockwave',
+      floodOut: 'Submerge', slashOut: 'Sliced in two',
+      scribbleOut: 'Scribble away', candleOut: 'Blow out'
+    },
+    decor: {
+      brackets: 'Corner marks', rings: 'Coordinate rings', dots: 'Dotted ring',
+      leaders: 'Leader lines', blobs: 'Ink stains', bars: 'Rough bands',
+      counter: 'Large numbers', cropMarks: 'Crop marks',
+      indexNum: 'Sequence number', dateStamp: 'Photo date stamp',
+      qrBlock: 'QR inspired blocks', guides: 'Guide lines',
+      checkerStrip: 'Checker strip', beatRing: 'Beat ring',
+      speedCorner: 'Speed lines', risingParticles: 'Rising particles',
+      brushStroke: 'Brush stroke', tapePieces: 'Masking tape',
+      scribbleUnder: 'Hand drawn underline', crossOut: 'Editorial marks',
+      watermarkKanji: 'Large watermark character',
+      verticalStrip: 'Vertical text strip', romajiLine: 'Romanized line',
+      bracketsJP: 'Japanese corner brackets', seal: 'Red seal',
+      kamon: 'Family crest', seigaiha: 'Seigaiha wave pattern',
+      asanoha: 'Asanoha hemp leaf pattern', hanabi: 'Fireworks',
+      chochin: 'Paper lantern', shimenawa: 'Sacred rope', sensu: 'Folding fan',
+      tsukiKumo: 'Moon and clouds', momiji: 'Maple leaves',
+      namiGashira: 'Wave crest', kasumi: 'Mist',
+      registration: 'Registration marks', ruledLines: 'Ruled notebook',
+      indexTabs: 'Index tabs', moonPhases: 'Moon phases',
+      dandelion: 'Dandelion seeds', tally: 'Tally marks',
+      windowChrome: 'Window frame', notifBell: 'Notification bell',
+      likeCounter: 'Like counter', mediaControls: 'Playback controls'
+    },
+    treat: {
+      none: 'None', outline: 'Hollow letters', outlineFill: 'Outlined text',
+      doubleOutline: 'Double outline', extrude: 'Extruded text',
+      marker: 'Marker highlight', strike: 'Strikethrough',
+      boxed: 'Boxed text', gradientV: 'Vertical gradient',
+      splitColor: 'Two tone split', halftone: 'Halftone',
+      dotted: 'Dotted outline', alternate: 'Alternating colors',
+      wide: 'Wide letters', tall: 'Tall letters',
+      echoOutline: 'Echoed outline', emphasisDots: 'Emphasis dots',
+      neonOutline: 'Neon tubing', glitchSplit: 'Misregistered colors',
+      stencilGap: 'Stencil gaps', sizeWave: 'Rhythmic letter sizes',
+      rotateAlt: 'Alternating angles', baselineShift: 'Staggered baseline',
+      fauxBold: 'Extra bold', circled: 'Circled letters',
+      bracketsQuote: 'Quotation marks', reflection: 'Reflection',
+      sticker: 'Sticker outline', kerningWide: 'Wide letter spacing',
+      monoGrid: 'Manuscript grid', outlineOffset: 'Offset outline',
+      toneShadow: 'Halftone shadow', fadeChars: 'Fading letters',
+      cutShift: 'Offset cut', focusPull: 'Focus shift',
+      spotChar: 'Highlighted character', ransom: 'Cutout letters'
+    },
+    bg: {
+      none: 'Solid color', seigaiha: 'Seigaiha waves',
+      asanoha: 'Asanoha pattern', topoLines: 'Contour lines',
+      ridgePlot: 'Mountain ridges', nightMoon: 'Moonlit night',
+      filmStrip: 'Filmstrip', vhsBand: 'VHS noise band',
+      godRays: 'Light rays', vignettePulse: 'Pulsing vignette',
+      paperCut: 'Paper cutout', bigChar: 'Oversized letters',
+      splitV: 'Vertical color split', splitH: 'Horizontal color split',
+      splitDiag: 'Diagonal color split', tvBars: 'TV color bars',
+      speedLines: 'Speed lines', bokehBg: 'Bokeh',
+      particlesBg: 'Floating particles', eqBars: 'Equalizer bars',
+      letterbox: 'Cinema letterbox', noiseField: 'Moving noise'
+    },
+    cam: {
+      push: 'Slow push in', rackFocus: 'Rack focus',
+      floatNoise: 'Floating camera', vertigo: 'Dolly zoom',
+      spiralIn: 'Spiral zoom', jelly: 'Elastic wobble',
+      pullOut: 'Pull out', panL: 'Pan left', panR: 'Pan right',
+      dutch: 'Dutch angle', beatPunch: 'Zoom on beat',
+      driftDiag: 'Diagonal drift', shakeHard: 'Strong shake',
+      stepZoom: 'Stepped zoom'
+    },
+    fx: {
+      chroma: 'Chromatic jump', slice: 'Slice glitch', block: 'Block glitch',
+      zoom: 'Zoom blur', radialChroma: 'Radial color fringing',
+      bulge: 'Fisheye distortion', macroBlock: 'Compression blocks',
+      ditherBit: '1 bit dither', rotateSnap: 'Angle snap',
+      echoFrames: 'Frame echoes', kaleido: 'Kaleidoscope',
+      bandInvert: 'Inverted band', anamorphic: 'Anamorphic flare',
+      tvStatic: 'TV static', dustScratches: 'Film scratches',
+      filmAdvance: 'Film advance', perspectiveTilt: 'Perspective tilt',
+      focusLines: 'Focus lines', starGlint: 'Star glint',
+      negativeRing: 'Inverted ring', shatter: 'Glass shatter',
+      defocus: 'Out of focus', rgbSplit: 'RGB separation',
+      vhsRoll: 'VHS roll', trackingNoise: 'Tracking noise',
+      posterize: 'Posterization', filmBurn: 'Film burn',
+      crtOff: 'CRT powers off'
+    },
+    trans: {
+      wipe: 'Edge wipe', diagonalWipe: 'Diagonal band wipe',
+      irisOpen: 'Iris opens', pushSlide: 'Push',
+      doorsOpen: 'Double doors', checker: 'Checkerboard',
+      blockDissolve: 'Block dissolve', inkBlob: 'Ink blot',
+      shatterTiles: 'Shattering tiles', sliceShift: 'Sliding strips',
+      cubeTurn: 'Cube turn', flashCross: 'Flash cut', pixelate: 'Pixel transition'
+    }
+  };
+  const acronym = { rgb: 'RGB', crt: 'CRT', vhs: 'VHS', qr: 'QR', tv: 'TV', led: 'LED', hud: 'HUD', jp: 'JP' };
+  const label = key => key.replace(/([a-z])([A-Z])/g, '$1 $2')
+    .replace(/([A-Za-z])([0-9])/g, '$1 $2')
+    .replace(/([0-9])([A-Za-z])/g, '$1 $2')
+    .replace(/_/g, ' ').split(' ').map((part, i) => acronym[part.toLowerCase()] || (i ? part.toLowerCase() : part.charAt(0).toUpperCase() + part.slice(1))).join(' ');
+  for (const group of J.GROUP_KEYS) {
+    for (const key of J.order(group)) {
+      const item = J.registry(group)[key];
+      if (item) item.name = (titles[group] || {})[key] || label(key);
+    }
+  }
+  const styles = {
+    noir: ['Noir Chroma', 'Black and white with cyan and amber color offsets'],
+    crimson: ['Crimson Signal', 'Deep red, monochrome type and damaged data'],
+    caution: ['Caution', 'Yellow, red and blue with instrument graphics'],
+    magenta: ['Pop Magenta', 'Hot pink, round bold type and callout lines'],
+    paper: ['Paper and Ink', 'Paper texture, indigo, magenta and serif echoes'],
+    hud: ['Dark HUD', 'Charcoal, fine frames, orange accents and eclipses'],
+    mint: ['Mint Terminal', 'Black, teal and lime with scan effects'],
+    specimen: ['Type Specimen', 'Ink colored background with serif annotations'],
+    transit: ['Transit', 'Olive and yellow with signage and halftone'],
+    blueprint: ['Blueprint', 'Blue, white and black graphic collage'],
+    rouge: ['Rouge Gradient', 'Light gray and red gradients with capsules'],
+    mono: ['Mono RGB', 'Gray space, white serif and bold RGB separation'],
+    sakura: ['Sakura', 'Soft cherry pink and plum with rounded and serif type'],
+    ocean: ['Deep Sea', 'Navy, glowing cyan, bubbles and light sans type'],
+    sunset: ['Sunset Gradient', 'Orange to violet, bold serif and backlight'],
+    forest: ['Forest Notebook', 'Moss, natural paper and pencil lettering'],
+    vapor: ['Vaporwave', 'Pastel pink and blue with VHS bloom'],
+    newsprint: ['Newsprint', 'Gray paper, black and red with halftone registration'],
+    synth80: ['Synth 80s', 'Black with neon magenta, cyan and scanlines'],
+    kraft: ['Kraft Paper', 'Warm paper, red and indigo stamps and washi tape'],
+    candy: ['Candy', 'Mint and fruit pastel colors with bouncing letters'],
+    acid: ['Acid', 'Black, acid green and magenta with distressed type'],
+    sumi: ['Ink and Vermilion', 'Japanese paper, brush lettering and red seals'],
+    gold: ['Golden Night', 'Deep black, gold foil, ivory serif and glints']
+  };
+  for (const [key, [name, desc]] of Object.entries(styles)) {
+    J.STYLES[key].name = name; J.STYLES[key].desc = desc;
+  }
+  for (const [key, name] of Object.entries({glitch:'Glitch', calm:'Gentle', pop:'Pop', graphic:'Graphic', editorial:'Editorial', emotional:'Emotional', chaos:'Anything goes'})) J.MOODS[key].name = name;
+  J.SAMPLE_LYRICS = 'I remember/the color of dawn\nA voice faded into the distance\nCan we still make it in time?\n*Transparent* is not how this ends!';
+})();
+
+/* part sets (horror / typo / kinetic): names, styles and the horror mood */
+(() => {
+  'use strict';
+  const P = {"layout": {"hrFlashlight": "Flashlight", "hrDoorGap": "Door Gap", "hrWallScrawl": "Wall Scrawl", "hrCctv": "CCTV Monitor", "hrOuija": "Spirit Board", "hrMissing": "Missing Poster", "hrWrongOne": "The Wrong Glyph", "hrRisingDark": "Out of the Dark", "hrRedacted": "Redacted File", "hrStaticTv": "Static TV", "hrSpiritPhoto": "Spirit Photo", "hrWrongShadow": "Wrong Shadow", "tyKeySplit": "Key Glyph Split", "tyCropGiant": "Cropped Giant", "tyCross": "Cross Setting", "tyBandHide": "Band Cover", "tyRuby": "Ruby Notes", "tyBaseline": "Ruled Lines", "tyScaleSteps": "Size Crescendo", "tyJustify": "Justified Stack", "tyIndexTable": "Glyph Table", "tySplitType": "Split Type", "tyErode": "Eroding Repeat", "tyVRuler": "Vertical Scale", "tyFullTrack": "Full-Width Tracking", "tyStatCount": "Glyph Count", "tyMargin": "White Space", "tyRotBlock": "Rotated Block", "tySquare": "Square Setting", "tyLineFocus": "Line Highlight", "knSlamStack": "Slam Stack", "knQuarterTurn": "Quarter Turn", "knSwapCenter": "Word Swap", "knZoomDive": "Dive Into Letter", "knFlowSnap": "Flow and Snap", "knSeesaw": "Seesaw", "knTypeSlam": "Type then Slam", "knRhythmCuts": "Word Jump Cuts", "knPathRide": "Loop Track", "knGearWords": "Gears", "knCollide": "Head-on Crash", "knTumble": "Tumbling Boxes", "knReflow": "Vertical to Line", "knPadGrid": "Drum Pads"}, "enter": {"hrBlinkCreep": "Between Blinks", "hrJumpScare": "Jump Scare", "hrUneasy": "Uneasy Timing", "hrVhold": "Vertical Hold", "hrMirrorSnap": "Mirror Writing", "hrManifest": "Manifest", "hrClawReveal": "Claw Marks", "tyKeyFirst": "Key Glyph First", "tyLineWipe": "Line-by-Line Wipe", "tyZoomOne": "One by One Zoom", "tyUnderLift": "Rise from Underline", "tyDotGrow": "Dot to Glyph", "tyBracketOpen": "Brackets Open", "tyRetype": "Retype", "tyRubyDrop": "From Ruby", "knWordSlam": "Word Slam", "knTypeToSlam": "Type and Grow", "knReplaceIn": "Swap In", "knHingeDrop": "Hinge Drop", "knLoopIn": "Loop In", "knPushIn": "Push In", "knInertia": "Hard Brake", "knWordSpin": "Word Spin", "knDiveIn": "Words From Camera", "knStretchOut": "Tape Stretch"}, "exit": {"hrPulledDown": "Pulled Under", "hrLookBack": "One Remains", "hrTurnAway": "Turn Away", "hrShiver": "Shiver Out", "hrSwallow": "Swallowed", "hrFlickerDie": "Dying Flicker", "hrDrain": "Drain", "tyStrike": "Strike Out", "tyToDot": "Back to Dots", "tyLineFeed": "Line Feed", "tyBracketClose": "Brackets Close", "tyToIndex": "Turn to Numbers", "tyKeyLast": "Key Glyph Last", "tyUnderSink": "Sink into Underline", "tyFoldVert": "Fold to Vertical", "knWordKick": "Word Kick", "knPushOut": "Push Out", "knDiveGlyph": "Dive Into Letter", "knLaunch": "Launch", "knWordBlink": "Words Blink Out", "knCloseGap": "Close the Gaps", "knJumpCutOut": "Jump Cut", "knStackAway": "Stack and Drop"}, "hold": {"hrTwitch": "Twitch", "hrStare": "Staring Glyph", "hrLagOne": "The Late One", "hrFlickerLight": "Failing Light", "tyKeyPulse": "Key Glyph Pulse", "tyReadCursor": "Reading Cursor", "tyOutlineBlink": "Outline Blink", "tyTrackStep": "Tracking Steps", "knWordPulse": "Word Pulse", "knCounterRock": "Counter Rock", "knWordRide": "Word Surf", "knTickShift": "Tick Shift", "knBeatLean": "Beat Lean", "knGapBreath": "Breathing Gaps"}, "decor": {"hrScratches": "Claw Scratches", "hrSigil": "Sigil", "hrWatchEye": "Watching Eye", "hrStaticPatch": "Static Patches", "hrDustBeam": "Dusty Light Beam", "hrDrips": "Ink Drips", "hrCracks": "Cracks", "tyColophon": "Colophon", "tyRunningHead": "Running Head & Folio", "tyGlyphBody": "Glyph Body Lines", "tyTextRule": "Text Rule", "tyTypeScale": "Type Scale", "tyBigPunct": "Big Quote Marks", "knSpeedTrail": "Trailing Speed Lines", "knWordTicks": "Word Counter"}, "treat": {"hrInkBleed": "Bleeding Ink", "hrEroded": "Eroded", "hrRedact": "Redacted", "hrDoubleExp": "Double Exposure", "tyHollowKey": "Hollow Key Glyph", "tyHeadRules": "Head & Foot Rules", "tyHeadBig": "Large Initial", "tyIndexSup": "Glyph Numbers", "knWordScale": "Big and Small Words", "knWordPlate": "Word Knockout"}, "bg": {"hrFailingLamp": "Failing Lamp", "hrCorridor": "Dark Corridor", "hrMold": "Spreading Stains", "hrDeadTrees": "Dead Forest"}, "cam": {"hrNervous": "Frightened Handheld", "hrDutchSnap": "Sudden Tilt", "knReadPan": "Reading Pan", "knTiltKick": "Tilt Kick", "knCardFlip": "Card Flip", "knShearKick": "Shear Kick", "knJumpCut": "Jump Cut", "knRushIn": "Rush In"}, "fx": {"hrSubliminal": "Subliminal", "hrSignalLoss": "Signal Loss", "hrPassingShadow": "Passing Shadow"}, "trans": {"hrStaticCut": "Static Cut", "hrBlink": "Blink", "tyRuleWipe": "Ruled Line Wipe", "tyGridCells": "Grid Cell Fill", "knCornerSwing": "Corner Swing", "knStutterCut": "Stutter Cut", "knStripSlam": "Strip Slam"}};
+  for (const [g, m] of Object.entries(P)) { const t = J.registry(g) || {}; for (const [k, n] of Object.entries(m)) if (t[k]) t[k].name = n; }
+  const S = {"hrRuin": ["Ruins", "Faded green-grey, rust red and echoing serif type"], "hrNightRec": ["Midnight Recording", "Pitch-black frames, CCTV white and red, static"], "hrCurse": ["Cursed Letter", "Yellowed paper, faded ink and dark red handwriting"]};
+  for (const [k, [n, d]] of Object.entries(S)) if (J.STYLES[k]) { J.STYLES[k].name = n; J.STYLES[k].desc = d; }
+  if (J.MOODS.horror) J.MOODS.horror.name = "Horror";
+})();
+
+(() => {
+  const S = {"hrRuin": ["Ruinas", "Verde grisáceo desvaído, rojo óxido y ecos serif"], "hrNightRec": ["Grabación de medianoche", "Negro intenso, blanco y rojo de CCTV, ruido estático"], "hrCurse": ["Carta maldita", "Papel amarillento, tinta desvaída y escritura rojo oscuro"], "noir": ["Noir cromático", "Blanco y negro con desplazamientos cian y ámbar"], "crimson": ["Señal carmesí", "Rojo oscuro, tipografía monocroma y datos corruptos"], "caution": ["Precaución", "Amarillo, rojo, azul y gráficos de panel de control"], "magenta": ["Pop magenta", "Rosa intenso, tipografía redondeada y líneas guía"], "paper": ["Papel y tinta", "Textura de papel, índigo, magenta y sombras serif"], "hud": ["HUD oscuro", "Carbón, marcos finos, acentos naranjas y eclipse"], "mint": ["Terminal menta", "Negro, verde azulado, lima y efecto de barrido"], "specimen": ["Muestra tipográfica", "Fondo color tinta con anotaciones serif"], "transit": ["Tránsito", "Oliva y amarillo, señales y semitonos"], "blueprint": ["Plano", "Collage gráfico azul, blanco y negro"], "rouge": ["Degradado rouge", "Degradado gris claro y rojo con formas de cápsula"], "mono": ["Mono RGB", "Espacio gris, serif blanca y separación RGB marcada"], "sakura": ["Sakura", "Rosa sakura suave y ciruela, con fuentes redondeadas y serif"], "ocean": ["Mar profundo", "Azul marino, cian luminoso, burbujas y sans serif ligera"], "sunset": ["Atardecer", "Degradado naranja a violeta, serif gruesa y contraluz"], "forest": ["Notas del bosque", "Verde musgo, papel natural y escritura a lápiz"], "vapor": ["Vaporwave", "Rosa y azul pastel con resplandor VHS"], "newsprint": ["Papel de periódico", "Papel gris, negro y rojo, semitonos y desregistro"], "synth80": ["Synth de los 80", "Fondo negro con magenta y cian neón y líneas de barrido"], "kraft": ["Papel kraft", "Papel cálido, sellos rojos e índigo y cinta de papel"], "candy": ["Caramelo", "Menta y tonos pastel frutales con letras elásticas"], "acid": ["Ácido", "Negro, verde ácido y magenta con tipografía áspera"], "sumi": ["Tinta y bermellón", "Papel japonés, caligrafía a pincel y sello rojo"], "gold": ["Noche dorada", "Negro intenso, pan de oro, serif marfil y destellos"]};
+  for (const [k, [n, d]] of Object.entries(S)) if (J.STYLES[k]) { J.STYLES[k].name = n; J.STYLES[k].desc = d; }
+  const M = {"glitch": "Glitch", "calm": "Sereno", "pop": "Pop", "graphic": "Gráfico", "editorial": "Editorial", "emotional": "Emocional", "chaos": "Caótico", "horror": "Terror"};
+  for (const [k, n] of Object.entries(M)) if (J.MOODS[k]) J.MOODS[k].name = n;
+  J.SAMPLE_LYRICS = "Aún recuerdo/el color del amanecer\nUna voz que se deshace suena a lo lejos\nOye, ¿todavía estamos a tiempo?\n¡No puedo terminar siendo *transparente*!";
+})();
+
 /* ============================================================
    JIZURA — editor UI
    ============================================================ */
@@ -36563,7 +36814,7 @@ J.exportCompleteMP4 = async o => {
 if (!document.getElementById('app')) return;          // engine-only pages (tests)
 const $ = id => document.getElementById(id);
 const LS_KEY = 'jizura.project.v1';
-const HUD_CHARS = '0123456789:./-_()【】・No.LYRICRECUNTITLEDXYlinebpminterlude—─／ ';
+const HUD_CHARS = '0123456789:./-_()【】 · No.LYRICRECUNTITLEDXYlinebpminterlude—─／ ';
 const ICON = {
   dice: '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="2" y="2" width="12" height="12" rx="2"/><circle cx="5.5" cy="5.5" r="1" fill="currentColor"/><circle cx="10.5" cy="10.5" r="1" fill="currentColor"/><circle cx="10.5" cy="5.5" r="1" fill="currentColor"/><circle cx="5.5" cy="10.5" r="1" fill="currentColor"/></svg>',
   lock: '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5 7V5a3 3 0 0 1 6 0v2"/></svg>',
@@ -36575,10 +36826,10 @@ const ICON = {
 const S = { project: null, plan: null, audio: null, renderer: new J.Renderer(), playing: false, t: 0, t0: 0, loop: 'all', loopHold: null, need: true, exporting: null, tap: null, slow: false, lineEls: [], curLine: -2 };
 const LOOP_CYCLE = ['all', 'line', 'cut', false];
 const LOOP_COPY = {
-  all:  { ja: 'ループ', en: 'Loop', titleJa: '全体を繰り返し', titleEn: 'Loop the whole piece' },
-  line: { ja: '行ループ', en: 'Line loop', titleJa: 'この行を繰り返し', titleEn: 'Loop this line' },
-  cut:  { ja: 'カットループ', en: 'Cut loop', titleJa: 'このカットを繰り返し', titleEn: 'Loop this cut' },
-  off:  { ja: 'ループ', en: 'Loop', titleJa: '繰り返しなし', titleEn: 'No loop' },
+  all:  { ja: 'Loop', en: 'Loop', titleJa: 'Loop the whole piece', titleEn: 'Loop the whole piece' },
+  line: { ja: 'Line loop', en: 'Line loop', titleJa: 'Loop this line', titleEn: 'Loop this line' },
+  cut:  { ja: 'Cut loop', en: 'Cut loop', titleJa: 'Loop this cut', titleEn: 'Loop this cut' },
+  off:  { ja: 'Loop', en: 'Loop', titleJa: 'No loop', titleEn: 'No loop' },
 };
 const isEn = () => document.documentElement.lang === 'en';
 function cutAround(t) {
@@ -36649,7 +36900,7 @@ function initVolume() {
   let v = 0.8, m = false;
   try { const o = JSON.parse(localStorage.getItem('jizura.previewVolume') || 'null'); if (o) { v = +o.v; m = !!o.m; } } catch (e) {}
   if (!(v >= 0 && v <= 1)) v = 0.8;
-  const show = () => { el.value = Math.round(AP.vol * 100); mb.textContent = AP.muted || AP.vol === 0 ? '消音' : '音量'; mb.setAttribute('aria-pressed', String(AP.muted)); el.title = '音量 ' + Math.round(AP.vol * 100) + '%'; };
+  const show = () => { el.value = Math.round(AP.vol * 100); mb.textContent = AP.muted || AP.vol === 0 ? 'Muted' : 'Vol'; mb.setAttribute('aria-pressed', String(AP.muted)); el.title = 'Volume ' + Math.round(AP.vol * 100) + '%'; };
   const save = () => { try { localStorage.setItem('jizura.previewVolume', JSON.stringify({ v: AP.vol, m: AP.muted })); } catch (e) {} };
   AP.setVol(v, m); show();
   el.addEventListener('input', () => { AP.setVol(el.value / 100, false); show(); save(); });
@@ -36703,9 +36954,9 @@ function migrateOrder(o, p) {
     o.exportRange = idx.length ? { from: Math.min(...idx), to: Math.max(...idx) } : null;
   }
 }
-const SET_UI = { horror: { name: 'ホラー', badge: 'ホ' }, typo: { name: '文字PV系', badge: '文' }, kinetic: { name: 'キネティック', badge: 'キ' } };
+const SET_UI = { horror: { name: 'Horror', badge: 'H' }, typo: { name: 'Typographic', badge: 'T' }, kinetic: { name: 'Kinetic', badge: 'K' } };
 function setBadges(d) {
-  return (d && d.extra ? '<span class="set-badge ex" title="最初の公開版のあとに追加">追加</span>' : '') + (d && d.wa ? '<span class="set-badge" title="和風の演出">和</span>' : '')
+  return (d && d.extra ? '<span class="set-badge ex" title="Added after the original release">New</span>' : '') + (d && d.wa ? '<span class="set-badge" title="Japanese motifs">JP</span>' : '')
     + (d && d.set && SET_UI[d.set] ? `<span class="set-badge set-${d.set}" title="${SET_UI[d.set].name}">${SET_UI[d.set].badge}</span>` : '');
 }
 function loadLocal() { try { const s = localStorage.getItem(LS_KEY); if (s) return mergeProject(JSON.parse(s)); } catch (e) {} return mergeProject(null); }
@@ -36725,7 +36976,7 @@ function audioLike() {
   if (T.bpm > 0) return { beats: J.beatGrid(T.bpm, T.beatOffset || 0, 600) };
   return null;
 }
-/* 自動判定のとき、判定結果を言語欄の横に出す */
+/* Automático判定のとき、判定結果を言語欄の横に出す */
 function langNote() {
   const el = $('langNote'); if (!el) return;
   el.textContent = (S.project.lang || 'auto') === 'auto' ? '→ ' + J.LANG_LABEL[J.resolveLang(S.project)] : '';
@@ -36778,14 +37029,14 @@ async function ensureFonts() {
   const key = txt + '|' + keys.join(',') + '|' + Object.keys(J.FONTS).length + '|' + J.lang;   // the lyric language changes the faces
   if (key === fontKey) return;
   fontKey = key;
-  showMsg('フォントを読み込み中…');
+  showMsg('Loading fonts…');
   try { await J.ensureFonts(txt, keys); } catch (e) {}
   showMsg(null); S.need = true; drawStyleGrid(); loadThumbFonts();
 }
 // style thumbnails need two glyphs of every style's display face — fetched only once the style grid is actually shown
 function loadThumbFonts() {
   if (thumbFonts || !$('styleGrid').offsetParent) return;
-  thumbFonts = J.ensureFonts('歌詞', [...new Set(J.STYLE_ORDER.map(k => J.STYLES[k].fonts.display[0]))]).then(() => drawStyleGrid()).catch(() => {});
+  thumbFonts = J.ensureFonts('Letra', [...new Set(J.STYLE_ORDER.map(k => J.STYLES[k].fonts.display[0]))]).then(() => drawStyleGrid()).catch(() => {});
 }
 function showMsg(m) { const el = $('viewMsg'); if (!m) { el.hidden = true; return; } el.textContent = m; el.hidden = false; }
 
@@ -36855,11 +37106,11 @@ function play() {
   refreshLoopHold();
   if (S.audio) AP.play(S.audio.buffer, S.t, playRate());
   else S.t0 = performance.now() - S.t * 1000 / playRate();
-  S.playing = true; J.workBackground?.resume(); $('btnPlay').textContent = '❚❚'; $('btnPlay').setAttribute('aria-label', '一時停止');
+  S.playing = true; J.workBackground?.resume(); $('btnPlay').textContent = '❚❚'; $('btnPlay').setAttribute('aria-label', 'Pause');
 }
 function pause() {
   S.playing = false; AP.stop(); J.workBackground?.sync(true);
-  $('btnPlay').textContent = '▶'; $('btnPlay').setAttribute('aria-label', '再生'); S.need = true;
+  $('btnPlay').textContent = '▶'; $('btnPlay').setAttribute('aria-label', 'Reproducir'); S.need = true;
 }
 function seek(t) {
   S.t = J.clamp(t, 0, Math.max(0, S.plan.duration - 1e-3));
@@ -36932,7 +37183,7 @@ function drawTimeline() {
     x.fillStyle = on ? '#f5a50c' : man ? '#6fb7c8' : '#5d5a63'; x.fillRect(lx - (on ? dpr : 0), 0, on ? 2 * dpr : 1, top);
     // handle
     x.beginPath(); x.moveTo(lx - 5 * dpr, 0); x.lineTo(lx + 5 * dpr, 0); x.lineTo(lx, 7 * dpr); x.closePath(); x.fill();
-    x.fillStyle = on ? '#f5a50c' : '#8e8a94'; x.fillText(String(ln.index + 1).padStart(2, '0') + (ln.interlude ? ' 間奏' : ''), lx + 4 * dpr, 17 * dpr);
+    x.fillStyle = on ? '#f5a50c' : '#8e8a94'; x.fillText(String(ln.index + 1).padStart(2, '0') + (ln.interlude ? ' inst.' : ''), lx + 4 * dpr, 17 * dpr);
   }
   if (TL.z > 1) {                                          // where the view sits in the whole song
     x.fillStyle = 'rgba(255,255,255,0.18)'; x.fillRect(0, h - 2 * dpr, w, 2 * dpr);
@@ -36994,8 +37245,8 @@ function bindFollow() {
 
 /* ---------------- cut info ---------------- */
 const CHIP_GROUPS = [
-  ['layout', 'l', 'レイアウト'], ['enter', 'e', '登場'], ['hold', 'h', '保持'], ['exit', 'x', '退場'],
-  ['decor', '', '装飾'], ['treat', 't', '加工'], ['bg', 'b', '背景'], ['cam', 'c', 'カメラ'], ['trans', 'c', 'つなぎ'],
+  ['layout', 'l', 'Layout'], ['enter', 'e', 'Entrance'], ['hold', 'h', 'Hold'], ['exit', 'x', 'Exit'],
+  ['decor', '', 'Decoration'], ['treat', 't', 'Treatment'], ['bg', 'b', 'Background'], ['cam', 'c', 'Camera'], ['trans', 'c', 'Transition'],
 ];
 const cutPick = { g: null, line: -1, k: -1 };
 let lastCutIdx = -2;
@@ -37045,7 +37296,7 @@ function cutGroupVal(cut, g) {
   return '';
 }
 function groupName(g, k) {
-  if (!k) return 'なし';
+  if (!k) return 'Ninguno';
   const tbl = J.registry(g);
   return (tbl && tbl[k] && tbl[k].name) || k;
 }
@@ -37078,7 +37329,7 @@ function rerollCurrentCut(kind) {
   }
   const cut = J.cutAt(S.plan, S.t);
   const k = lyricCutK(cut);
-  if (!cut || k < 0) { toast('この位置のカットは抽選できません'); return; }
+  if (!cut || k < 0) { toast('No se puede volver a sortear el corte en esta posición'); return; }
   remember();
   const n = [...String(cut.text || '').replace(/\s+/g, '')].length;
   const groups = kind === 'omakase'
@@ -37095,7 +37346,7 @@ function rerollCurrentCut(kind) {
   replan();
   commit();
   seek(t0);
-  toast(kind === 'omakase' ? 'このカットをおまかせ' : 'このカットをシャッフル');
+  toast(kind === 'omakase' ? 'Randomize this cut' : 'Shuffle this cut');
 }
 function updateCutInfo() {
   const cut = J.cutAt(S.plan, S.t);
@@ -37108,19 +37359,19 @@ function updateCutInfo() {
   document.querySelectorAll('.cut-lay.playing').forEach(x => x.classList.remove('playing'));
   if (cut && S.lineEls[li]) { const kk = lyricCutK(cut), cs = kk >= 0 && S.lineEls[li].querySelector(`.cut-lay[data-k="${kk}"]`); if (cs) cs.classList.add('playing'); }
   const el = $('cutInfo');
-  if (!cut) { el.innerHTML = '<span class="hint">この位置にカットはありません</span>'; closeCutPick(); return; }
+  if (!cut) { el.innerHTML = '<span class="hint">No cut at this position</span>'; closeCutPick(); return; }
   if (S.mode !== 'pro') {          // かんたん／スマホは本家と同じ静的なチップ表示
     closeCutPick();
     const chip = (cls, k, v) => `<span class="chip ${cls}"><b>${k}</b>${v}</span>`;
     const n = (tbl, k) => (tbl[k] ? tbl[k].name : k);
     el.innerHTML = [
       `<span class="chip mono">#${String(cut.index + 1).padStart(2, '0')}</span>`,
-      chip('l', 'レイアウト', n(J.LAYOUTS, cut.layout)), chip('e', '登場', n(J.ENTER, cut.enter)), chip('h', '保持', n(J.HOLD, cut.hold)), chip('x', '退場', n(J.EXIT, cut.exit)),
-      cut.decor && cut.decor.length ? chip('', '装飾', cut.decor.map(d => n(J.DECOR, d.id)).join('・')) : '',
-      cut.treat && cut.treat !== 'none' ? chip('t', '加工', n(J.TREAT, cut.treat)) : '',
-      cut.bg && cut.bg !== 'none' ? chip('b', '背景', n(J.BG, cut.bg)) : '',
-      cut.cam && cut.cam !== 'push' ? chip('c', 'カメラ', n(J.CAMERA, cut.cam)) : '',
-      cut.trans ? chip('c', 'つなぎ', n(J.TRANS, cut.trans)) : '',
+      chip('l', 'Layout', n(J.LAYOUTS, cut.layout)), chip('e', 'Entrance', n(J.ENTER, cut.enter)), chip('h', 'Hold', n(J.HOLD, cut.hold)), chip('x', 'Exit', n(J.EXIT, cut.exit)),
+      cut.decor && cut.decor.length ? chip('', 'Decoration', cut.decor.map(d => n(J.DECOR, d.id)).join(' · ')) : '',
+      cut.treat && cut.treat !== 'none' ? chip('t', 'Treatment', n(J.TREAT, cut.treat)) : '',
+      cut.bg && cut.bg !== 'none' ? chip('b', 'Background', n(J.BG, cut.bg)) : '',
+      cut.cam && cut.cam !== 'push' ? chip('c', 'Camera', n(J.CAMERA, cut.cam)) : '',
+      cut.trans ? chip('c', 'Transition', n(J.TRANS, cut.trans)) : '',
     ].join('');
     return;
   }
@@ -37132,8 +37383,8 @@ function updateCutInfo() {
     const forced = slot[g] != null && slot[g] !== '' && !quiet[g];
     bits.push(`<button type="button" class="chip ${cls}${forced ? ' is-forced' : ''}" data-g="${g}" aria-pressed="${cutPick.g === g ? 'true' : 'false'}" ${k < 0 ? 'disabled' : ''}><b>${label}</b>${escapeHtml(groupName(g, cutGroupVal(cut, g)))}</button>`);
   });
-  bits.push(`<button type="button" class="ghost small cut-roll" data-roll="shuffle" ${k < 0 ? 'disabled' : ''} title="このカットだけ構成を再抽選">シャッフル</button>`);
-  bits.push(`<button type="button" class="ghost small cut-roll accent" data-roll="omakase" ${k < 0 ? 'disabled' : ''} title="このカットだけ手法をランダムに">おまかせ</button>`);
+  bits.push(`<button type="button" class="ghost small cut-roll" data-roll="shuffle" ${k < 0 ? 'disabled' : ''} title="Re-roll the composition of only this cut">Shuffle</button>`);
+  bits.push(`<button type="button" class="ghost small cut-roll accent" data-roll="omakase" ${k < 0 ? 'disabled' : ''} title="Randomize the technique of only this cut">Randomize</button>`);
   el.innerHTML = bits.join('');
   if (k >= 0) {
     el.querySelectorAll('button.chip[data-g]').forEach(b => b.addEventListener('click', () => toggleCutPick(b.dataset.g, cut, k)));
@@ -37181,7 +37432,7 @@ function fillCutPick() {
     const none = document.createElement('button');
     none.type = 'button';
     none.className = 'tcard' + (forced === 'none' ? ' is-on' : '');
-    none.innerHTML = '<span class="tcard-name" style="padding:16px 6px"><span>なし</span></span>';
+    none.innerHTML = '<span class="tcard-name" style="padding:16px 6px"><span>Ninguno</span></span>';
     none.addEventListener('click', () => { setCutTech(cutPick.line, cutPick.k, g, 'none'); replan(); });
     grid.appendChild(none);
   }
@@ -37208,33 +37459,33 @@ function fillCutPick() {
 function renderLines() {
   const ol = $('lineList'); ol.innerHTML = ''; S.lineEls = []; S.curLine = -2;
   const ov = S.project.overrides, R = exportRangeLines();
-  const layoutOpts = '<option value="">自動</option>' + J.LAYOUT_ORDER.map(k => `<option value="${k}">${J.LAYOUTS[k].name}</option>`).join('');
+  const layoutOpts = '<option value="">Automático</option>' + J.LAYOUT_ORDER.map(k => `<option value="${k}">${J.LAYOUTS[k].name}</option>`).join('');
   // layout menus hold only their current choice until they are used: a long song has hundreds of them
   // (with ~180 options each, building them all made every replan slow)
   const lazyLay = (sel, v) => {
-    sel.innerHTML = '<option value="">自動</option>' + (v && J.LAYOUTS[v] ? `<option value="${v}">${J.LAYOUTS[v].name}</option>` : '');
+    sel.innerHTML = '<option value="">Automático</option>' + (v && J.LAYOUTS[v] ? `<option value="${v}">${J.LAYOUTS[v].name}</option>` : '');
     sel.value = v || '';
     const fill = () => { if (sel.dataset.full) return; const cur = sel.value; sel.innerHTML = layoutOpts; sel.value = cur; sel.dataset.full = '1'; };
     for (const ev of ['pointerdown', 'mousedown', 'focus', 'keydown', 'touchstart']) sel.addEventListener(ev, fill, { capture: true, passive: true });
   };
-  const cutOpts = '<option value="">カット 自動</option>' + [1, 2, 3, 4, 5, 6].map(n => `<option value="${n}">カット ${n}</option>`).join('');
+  const cutOpts = '<option value="">Cuts: auto</option>' + [1, 2, 3, 4, 5, 6].map(n => `<option value="${n}">Cuts: ${n}</option>`).join('');
   S.plan.lines.forEach((ln, i) => {
     const o = ov[i] || {};
     const li = document.createElement('li'); li.className = 'ln' + (ln.interlude ? ' is-inter' : '') + (R && i >= R.from && i <= R.to ? ' in-range' : '');
     const manual = S.project.timing.lineTimes && S.project.timing.lineTimes[i] != null;
-    const label = ln.interlude ? `〔間奏${ln.secs ? ' ' + ln.secs + '秒' : ''}〕` : ln.text;
+    const label = ln.interlude ? `[interlude${ln.secs ? ' ' + ln.secs + 's' : ''}]` : ln.text;
     li.innerHTML = `<span class="no">${String(i + 1).padStart(2, '0')}</span>
-      <input class="time mono" type="number" step="0.01" min="0" value="${ln.start.toFixed(2)}" title="開始（秒）${manual ? '・手動' : '・自動'}" aria-label="${i + 1}行目の開始秒" style="${manual ? 'border-color:var(--cyan)' : ''}">
+      <input class="time mono" type="number" step="0.01" min="0" value="${ln.start.toFixed(2)}" title="Start (s)${manual ? ' · manual' : ' · automatic'}" aria-label="Line ${i + 1} start time (s)" style="${manual ? 'border-color:var(--cyan)' : ''}">
       <span class="txt" title="${escapeHtml(label)}">${escapeHtml(label)}</span>
       <div class="meta"><span class="cuts"></span>
       <span class="tools">
-        <button class="icon ghost edit" title="この行の歌詞を直す" aria-label="${i + 1}行目の歌詞を直す">${ICON.pen}</button>
-        ${ln.interlude ? '' : `<select class="ncut" aria-label="${i + 1}行目のカット数">${cutOpts}</select>`}
-        ${ln.interlude ? '' : `<select class="lay pro-only" aria-label="レイアウト指定"></select>`}
-        <button class="icon ghost tapfrom" title="この行からタップで同期し直す" aria-label="${i + 1}行目からタップ">${ICON.tap}</button>
-        <button class="icon ghost rng" title="書き出す範囲にする（Shift+クリックで範囲を広げる）" aria-pressed="${R && i >= R.from && i <= R.to ? 'true' : 'false'}" aria-label="${i + 1}行目を書き出す範囲に">${ICON.range}</button>
-        ${ln.interlude ? '' : `<button class="icon ghost dice" title="この行を再抽選">${ICON.dice}</button>`}
-        ${ln.interlude ? '' : `<button class="icon ghost lock" title="この行の構成をロック" aria-pressed="${o.lock ? 'true' : 'false'}">${ICON.lock}</button>`}
+        <button class="icon ghost edit" title="Edit this line’s lyrics" aria-label="Edit the lyrics of line ${i + 1}">${ICON.pen}</button>
+        ${ln.interlude ? '' : `<select class="ncut" aria-label="Number of cuts in line ${i + 1}">${cutOpts}</select>`}
+        ${ln.interlude ? '' : `<select class="lay pro-only" aria-label="Choose layout"></select>`}
+        <button class="icon ghost tapfrom" title="Tap sync again from this line" aria-label="Tap sync from line ${i + 1}">${ICON.tap}</button>
+        <button class="icon ghost rng" title="Set as the export range (Shift+click extends it)" aria-pressed="${R && i >= R.from && i <= R.to ? 'true' : 'false'}" aria-label="Export line ${i + 1}">${ICON.range}</button>
+        ${ln.interlude ? '' : `<button class="icon ghost dice" title="Reroll this line">${ICON.dice}</button>`}
+        ${ln.interlude ? '' : `<button class="icon ghost lock" title="Lock this line" aria-pressed="${o.lock ? 'true' : 'false'}">${ICON.lock}</button>`}
       </span></div>`;
     const q = sel => li.querySelector(sel);
     if (q('.lay')) lazyLay(q('.lay'), o.layout || '');
@@ -37251,7 +37502,7 @@ function renderLines() {
         for (let j = i - 1; j >= 0; j--) { const f = fix(j); if (f != null) { lo = f + 0.05; break; } }
         for (let j = i + 1; j < L.length; j++) { const f = fix(j); if (f != null) { hi = f - 0.05; break; } }
         let w = Math.max(0, v);
-        if (hi >= lo && (w < lo || w > hi)) { w = J.clamp(w, lo, hi); toast(`前後の行と順番が入れ替わらないよう ${w.toFixed(2)} 秒にしました`); }
+        if (hi >= lo && (w < lo || w > hi)) { w = J.clamp(w, lo, hi); toast(`Set to ${w.toFixed(2)} s so the lines stay in order`); }
         lt[i] = +w.toFixed(3);
       } else delete S.project.timing.lineTimes[i];
       replan();
@@ -37277,18 +37528,18 @@ function renderLines() {
       sel.className = 'cut-lay pro-only' + (forced ? ' is-forced' : '');
       lazyLay(sel, forced || c.layout);
       sel.title = `${c.text}｜${J.ENTER[c.enter].name} → ${J.EXIT[c.exit].name}`;
-      sel.setAttribute('aria-label', `${i + 1}行目 カット${k + 1}のレイアウト`);
+      sel.setAttribute('aria-label', `Layout of cut ${k + 1} on line ${i + 1}`);
       sel.style.borderColor = `hsla(${layoutHue(c.layout)},70%,58%,0.7)`;
       sel.addEventListener('pointerdown', () => seek(c.start + Math.min(c.dur * 0.5, c.inDur + 0.05)));
       sel.addEventListener('change', e => { setCutLayout(i, k, e.target.value); replan(); seek(c.start + Math.min(c.dur * 0.5, c.inDur + 0.05)); });
       sel.dataset.k = String(k);
-      // カットの開始時刻 (詳細モード): the first cut starts with the line; the others can be typed (empty = automatic)
+      // cutsの開始時刻 (詳細モード): the first cut starts with the line; the others can be typed (empty = automatic)
       if (k > 0) {
         const tIn = document.createElement('input');
         const own = o.cutTime && o.cutTime[k] != null;
         tIn.type = 'number'; tIn.step = '0.01'; tIn.min = '0'; tIn.className = 'cut-time pro-only mono' + (own ? ' is-forced' : '');
-        tIn.value = c.start.toFixed(2); tIn.title = own ? 'このカットの開始時刻（手動）。空にすると自動に戻ります' : 'このカットの開始時刻（自動）。数値を入れると固定します';
-        tIn.setAttribute('aria-label', `${i + 1}行目 カット${k + 1}の開始時刻`);
+        tIn.value = c.start.toFixed(2); tIn.title = own ? 'Hora de inicio de este corte (manual). Déjalo vacío para volver al modo automático' : 'Hora de inicio de este corte (automática). Introduce un valor para fijarla';
+        tIn.setAttribute('aria-label', `Line ${i + 1}, start of cut ${k + 1}`);
         tIn.addEventListener('change', e => {
           const v = parseFloat(e.target.value);
           pushEdit();
@@ -37310,11 +37561,11 @@ function renderLines() {
     });
     ol.appendChild(li); S.lineEls.push(li);
   });
-  $('linesInfo').textContent = `${S.plan.lines.length}行 / ${S.plan.cuts.length}カット`;
+  $('linesInfo').textContent = `${S.plan.lines.length} lines / ${S.plan.cuts.length} cuts`;
   syncRangeUI();
 }
 
-/* ---------------- 行から歌詞を直す ---------------- */
+/* ---------------- line から歌詞を直す ---------------- */
 // the lyrics text is the source: a plan line knows the row it came from (ln.src); LRC time tags on that row are kept
 const LRC_PREFIX = /^\s*(?:\[\d+:\d+(?:[.:]\d+)?\])*/;
 function editLine(li, ln) {
@@ -37322,8 +37573,8 @@ function editLine(li, ln) {
   const rows = S.project.lyrics.replace(/\r/g, '').split('\n'), row = rows[ln.src] || '';
   const pre = (row.match(LRC_PREFIX) || [''])[0], body = row.slice(pre.length).trim();
   const txt = li.querySelector('.txt'), inp = document.createElement('input');
-  inp.type = 'text'; inp.className = 'txt-edit'; inp.value = body; inp.setAttribute('aria-label', `${ln.index + 1}行目の歌詞`);
-  inp.title = '記法（/ 区切り・*強調*・行末の ! ・| 注釈・[間奏 8]）もそのまま使えます。Enter で確定、Esc で取り消し';
+  inp.type = 'text'; inp.className = 'txt-edit'; inp.value = body; inp.setAttribute('aria-label', `Lyrics of line ${ln.index + 1}`);
+  inp.title = 'Lyric syntax works here too (/ cut, *emphasis*, final !, | note, [interlude 8]). Enter to apply, Esc to cancel';
   txt.replaceWith(inp); inp.focus(); inp.select();
   let done = false;
   const finish = ok => {
@@ -37333,14 +37584,14 @@ function editLine(li, ln) {
       pushEdit();
       rows[ln.src] = pre + v;
       S.project.lyrics = rows.join('\n'); $('lyrics').value = S.project.lyrics;
-      replan(); flushSave(); toast(`${ln.index + 1}行目の歌詞を直しました`);
+      replan(); flushSave(); toast(`Line ${ln.index + 1} updated`);
     } else renderLines();
   };
   inp.addEventListener('keydown', e => { if (e.key === 'Enter' && !e.isComposing) { e.preventDefault(); finish(true); } else if (e.key === 'Escape') { e.preventDefault(); finish(false); } });
   inp.addEventListener('blur', () => finish(true));
 }
 
-/* ---------------- 歌詞・タイミングの取り消し（Ctrl+Z） ---------------- */
+/* ---------------- 歌詞 · タイミングの取り消し（Ctrl+Z） ---------------- */
 // separate from the ◀ ▶ history of looks: lyric edits, dragged / typed / tapped line times
 const ED = { undo: [], redo: [] };
 const edSnap = () => JSON.stringify({ lyrics: S.project.lyrics, lineTimes: S.project.timing.lineTimes || {}, lineEnds: S.project.timing.lineEnds, source: S.project.timing.source });
@@ -37356,7 +37607,7 @@ function edGo(d) {
   if (o.source === 'srt' && o.lineEnds) { S.project.timing.lineEnds = o.lineEnds; S.project.timing.source = 'srt'; }
   if ('ov' in o) { S.project.overrides = o.ov || {}; S.project.exportRange = o.range || null; }
   replan(); flushSave(); updateEditBtns();
-  toast(d < 0 ? '元に戻しました' : 'やり直しました');
+  toast(d < 0 ? 'Se deshizo' : 'Se rehizo');
 }
 // LRC を読み込む: replaces the lyrics (and everything tied to line numbers, like 歌詞を消す); undoable
 function loadLrc(text) {
@@ -37370,14 +37621,14 @@ function loadLrc(text) {
   $('lyrics').value = P.lyrics;
   replan(); flushSave(); updateEditBtns(); seek(0);
   const n = J.parseLyrics(P.lyrics).lines.filter(l => l.lrc != null).length;
-  toast(`LRC を読み込みました（時刻付き ${n} 行・「元に戻す」で戻せます）`);
+  toast(`LRC loaded (${n} timed lines · Undo brings the old lyrics back)`);
 }
 function loadSrt(parsed) {
   if (S.tap || S.exporting) return;
   loadLrc(parsed.lyrics);
   S.project.timing.lineEnds = parsed.ends; S.project.timing.source = 'srt';
   replan(); flushSave(); seek(0);
-  toast(document.documentElement.lang === 'ja' ? `SRT を読み込みました（${parsed.count}字幕・開始と終了時刻を保持）` : `SRT loaded (${parsed.count} cues; start and end times preserved)`);
+  toast(document.documentElement.lang === 'ja' ? `Se cargó SRT (${parsed.count} subtítulos; se conservaron los tiempos de inicio y fin)` : `SRT loaded (${parsed.count} cues; start and end times preserved)`);
 }
 function saveLrc() {
   const R = exportRangeLines(), r = exportRange();
@@ -37395,7 +37646,7 @@ function clearLyrics() {
   P.lyrics = ''; P.timing.lineTimes = {}; P.overrides = {}; P.exportRange = null;
   delete P.timing.lineEnds; delete P.timing.source; $('lyrics').value = '';
   replan(); flushSave(); updateEditBtns(); seek(0);
-  toast('歌詞を消しました（「元に戻す」か Ctrl+Z で戻せます）');
+  toast('Se borró la letra (puedes recuperarla con Deshacer o Ctrl+Z)');
 }
 // 初期化: back to a blank project — song (also the copy kept in this browser), settings and both histories go
 let audioNameDefault = '';
@@ -37412,11 +37663,11 @@ async function resetAll() {
   TL.z = 1; TL.off = 0;
   $('lyrics').value = ''; fontKey = '';
   syncUI(); replan(); commit(); updateEditBtns(); flushSave(); seek(0);
-  toast('初期化しました');
+  toast('Se restableció la aplicación');
 }
 function updateEditBtns() { const u = $('btnUndoEdit'); if (u) u.disabled = !ED.undo.length; }
 
-/* ---------------- 書き出す範囲（選んだ行だけ） ---------------- */
+/* ---------------- 書き出す範囲（選んだline だけ） ---------------- */
 function exportRangeLines() {
   const r = S.project.exportRange, n = S.plan ? S.plan.lines.length : 0;
   if (!r || !n || !(r.from >= 0)) return null;
@@ -37438,15 +37689,15 @@ function setExportRange(i, extend) {
   else S.project.exportRange = { from: i, to: i };
   flushSave(); renderLines();
   const R2 = exportRangeLines();
-  toast(R2 ? `書き出す範囲：${R2.from + 1}${R2.to > R2.from ? '〜' + (R2.to + 1) : ''}行目` : '書き出す範囲：全体');
+  toast(R2 ? `Export range: line ${R2.from + 1}${R2.to > R2.from ? '–' + (R2.to + 1) : ''}` : 'Export range: whole song');
 }
 function syncRangeUI() {
   const R = exportRangeLines(), n = S.plan.lines.length;
-  const opts = (sel, first) => `<option value="-1">${first}</option>` + S.plan.lines.map((ln, i) => `<option value="${i}">${String(i + 1).padStart(2, '0')} ${escapeHtml((ln.interlude ? '〔間奏〕' : ln.text).slice(0, 14))}</option>`).join('');
-  document.querySelectorAll('.rngFrom').forEach(el => { el.innerHTML = opts(el, '全体'); el.value = R ? String(R.from) : '-1'; });
+  const opts = (sel, first) => `<option value="-1">${first}</option>` + S.plan.lines.map((ln, i) => `<option value="${i}">${String(i + 1).padStart(2, '0')} ${escapeHtml((ln.interlude ? '[interlude]' : ln.text).slice(0, 14))}</option>`).join('');
+  document.querySelectorAll('.rngFrom').forEach(el => { el.innerHTML = opts(el, 'Whole song'); el.value = R ? String(R.from) : '-1'; });
   document.querySelectorAll('.rngTo').forEach(el => { el.innerHTML = opts(el, '—'); el.value = R ? String(R.to) : '-1'; el.disabled = !R; });
   const r = exportRange();
-  document.querySelectorAll('.rngInfo').forEach(el => { el.textContent = r ? `${J.fmtTime(r.t0)} 〜 ${J.fmtTime(r.t1)}（${(r.t1 - r.t0).toFixed(1)}秒）` : `全体（${S.plan.duration.toFixed(1)}秒）`; });
+  document.querySelectorAll('.rngInfo').forEach(el => { el.textContent = r ? `${J.fmtTime(r.t0)} – ${J.fmtTime(r.t1)} (${(r.t1 - r.t0).toFixed(1)}s)` : `Whole song (${S.plan.duration.toFixed(1)}s)`; });
 }
 function bindRangeUI() {
   document.querySelectorAll('.rngFrom').forEach(el => el.addEventListener('change', () => {
@@ -37509,35 +37760,35 @@ function drawStyleGrid() {
     b.setAttribute('aria-pressed', S.project.style === k ? 'true' : 'false');
     const off = !J.randomOk(S.project, 'style', k);
     b.classList.toggle('set-off', off);
-    b.title = st.desc + (off ? (st.extra && S.project.extra !== true ? '（追加分がオフのため、おまかせでは選ばれません）' : st.set && !J.setOn(S.project, st.set) ? '（このセットがオフのため、おまかせでは選ばれません）' : '（和風の演出がオフのため、おまかせでは選ばれません）') : '');
+    b.title = st.desc + (off ? (st.extra && S.project.extra !== true ? ' (new effects disabled for automatic picks)' : st.set && !J.setOn(S.project, st.set) ? ' (this set is off for automatic picks)' : ' (Japanese motifs disabled for automatic picks)') : '');
     x.fillStyle = sc.bg; x.fillRect(0, 0, 192, 108);
     st.schemes.slice(1, 4).forEach((s2, i) => { x.fillStyle = s2.bg; x.fillRect(192 - 14 * (i + 1), 0, 14, 10); });
     const f = st.fonts.display[0];
     x.font = J.fontCSS(f, 46); x.textAlign = 'center'; x.textBaseline = 'middle';
-    x.fillStyle = sc.ghostB; x.fillText('歌詞', 96 - 3, 54 - 1, 184);
-    x.fillStyle = sc.ghostA; x.fillText('歌詞', 96 + 3, 54 + 2, 184);
-    x.fillStyle = sc.fg; x.fillText('歌詞', 96, 54, 184);
+    x.fillStyle = sc.ghostB; x.fillText('Letra', 96 - 3, 54 - 1, 184);
+    x.fillStyle = sc.ghostA; x.fillText('Letra', 96 + 3, 54 + 2, 184);
+    x.fillStyle = sc.fg; x.fillText('Letra', 96, 54, 184);
     x.fillStyle = sc.accent; x.fillRect(12, 90, 30, 4);
     x.font = J.fontCSS('mono', 9); x.textAlign = 'left'; x.fillStyle = sc.sub; x.fillText(k.toUpperCase(), 48, 93);
   });
 }
 function fontSelectOptions(sel) {
-  return '<option value="">スタイルの既定</option>' + Object.entries(J.FONTS).map(([k, f]) => {
+  return '<option value="">Style default</option>' + Object.entries(J.FONTS).map(([k, f]) => {
     const g = J.faceOf ? J.faceOf(k) : f, alt = g.label && g.label !== f.label ? ' → ' + g.label : '';   // the face actually used for the lyric language
     return `<option value="${escapeHtml(k)}" ${sel === k ? 'selected' : ''}>${escapeHtml(f.label + alt)}</option>`;
   }).join('');
 }
 function renderFontRoles() {
   const box = $('fontRoles'); box.innerHTML = '';
-  [['display', '見出し'], ['serif', '明朝枠'], ['body', '小さな文字']].forEach(([role, label]) => {
+  [['display', 'Display'], ['serif', 'Serif frame'], ['body', 'Small text']].forEach(([role, label]) => {
     const row = document.createElement('div'); row.className = 'font-row';
-    row.innerHTML = `<span class="muted">${label}</span><select aria-label="${label}のフォント">${fontSelectOptions(S.project.fonts[role])}</select>`;
+    row.innerHTML = `<span class="muted">${label}</span><select aria-label="${label} font">${fontSelectOptions(S.project.fonts[role])}</select>`;
     row.querySelector('select').addEventListener('change', e => { if (e.target.value) S.project.fonts[role] = e.target.value; else delete S.project.fonts[role]; fontKey = ''; replan(); });
     box.appendChild(row);
   });
 }
-const BASE_KEYS = [['bg', '背景'], ['fg', '文字'], ['sub', '補助']];
-const ACCENT_KEYS = [['accent', 'アクセント'], ['ghostA', 'ズレ色A'], ['ghostB', 'ズレ色B']];
+const BASE_KEYS = [['bg', 'Background'], ['fg', 'Text'], ['sub', 'Secondary']];
+const ACCENT_KEYS = [['accent', 'Accent'], ['ghostA', 'Offset A'], ['ghostB', 'Offset B']];
 function renderColors() {
   const st = J.STYLES[S.project.style] || J.STYLES.noir, sc = st.schemes[0];
   const c = S.project.colors;
@@ -37576,7 +37827,7 @@ function randomPalette() {
   do { p = J.randomPalette(bg); } while (guard++ < 6 && p.ghostA === c.ghostA && p.ghostB === c.ghostB);
   Object.assign(c, { accent: p.accent, ghostA: p.ghostA, ghostB: p.ghostB, accentOn: true });
   renderColors(); replan(); commit();
-  toast('配色：アクセント・ズレ色A/Bを変更', [p.accent, p.ghostA, p.ghostB]);
+  toast('Palette: changed accent and offset colors', [p.accent, p.ghostA, p.ghostB]);
 }
 
 /* ---------------- history of looks (◀ ▶) ---------------- */
@@ -37602,7 +37853,7 @@ function histGo(d) {
   H.i = j;
   Object.assign(S.project, JSON.parse(H.list[j]));
   fontKey = ''; syncUI(); replan(); updateHist();
-  toast(`${j + 1} / ${H.list.length} 案目`);
+  toast(`${j + 1} / ${H.list.length} variation`);
   restartPreview();
 }
 function updateHist() {
@@ -37619,9 +37870,9 @@ function updateHist() {
            this does not pin one technique in place.
    params: freezes the current value of the effects sliders, on-twos and flash.
    Neither goes into J.plan: they only bracket the places that rewrite the look (Randomize, mood reroll). */
-const LOCK_TITLE_ON = 'おまかせ／シャッフルで変えないようにロック';
-const TECH_LOCK_ON = 'おまかせでON／OFFを変えないようにロック';
-const LOCK_TITLE_OFF = 'ロック中。クリックで解除';
+const LOCK_TITLE_ON = 'Lock so Randomize / Shuffle leave this alone';
+const TECH_LOCK_ON = 'Lock so Randomize keeps this group’s ON/OFF selection';
+const LOCK_TITLE_OFF = 'Locked — click to unlock';
 function locksOf() {
   const P = S.project;
   if (!P.locks) P.locks = { tech: {}, params: {} };
@@ -37638,15 +37889,15 @@ function groupLabel(g) { const m = GROUPS.find(x => x[0] === g); return m ? m[1]
 function toggleTechLock(g) {
   const L = locksOf();
   remember();
-  if (L.tech[g]) { delete L.tech[g]; toast('ロック解除：' + groupLabel(g)); }
-  else { L.tech[g] = true; toast('ロック：' + groupLabel(g)); }
+  if (L.tech[g]) { delete L.tech[g]; toast('Unlocked: ' + groupLabel(g)); }
+  else { L.tech[g] = true; toast('Locked: ' + groupLabel(g)); }
   commit(); autosave(); renderTech();
 }
 function toggleParamLock(k) {
   const L = locksOf();
   remember();
-  if (L.params[k]) { delete L.params[k]; toast('ロック解除：' + lockName(k)); }
-  else { L.params[k] = true; toast('ロック：' + lockName(k)); }
+  if (L.params[k]) { delete L.params[k]; toast('Unlocked: ' + lockName(k)); }
+  else { L.params[k] = true; toast('Locked: ' + lockName(k)); }
   commit(); autosave(); renderFx();
 }
 function lockedEnabled() {                        // ON/OFF selection of every locked group, as it is now
@@ -37688,7 +37939,7 @@ function lockBtn(k, anchor) {                     // lock button for effects tha
   return b;
 }
 
-/* ---------------- おまかせ ---------------- */
+/* ---------------- Randomize ---------------- */
 function restartPreview() { seek(0); if (!S.playing && S.mode !== 'pro') play(); }
 const themeName = th => { const o = document.querySelector(`.themeSel option[value="${th}"]`); return o ? o.textContent : th; };
 function omakase() {
@@ -37700,7 +37951,7 @@ function omakase() {
   Object.assign(S.project, r);
   restoreEnabled(keepE); restoreParams(keepP);
   fontKey = ''; syncUI(); replan(); commit();
-  toast((th ? `おまかせ（${themeName(th)}）：` : 'おまかせ：') + `${J.STYLES[r.style].name} × ${J.MOODS[r.mood].name}`, r.colors.accentOn ? [r.colors.accent, r.colors.ghostA, r.colors.ghostB] : null);
+  toast((th ? `Randomized (${themeName(th)}): ` : 'Randomized: ') + `${J.STYLES[r.style].name} × ${J.MOODS[r.mood].name}`, r.colors.accentOn ? [r.colors.accent, r.colors.ghostA, r.colors.ghostB] : null);
   restartPreview();
 }
 // change just one aspect of the current look
@@ -37714,7 +37965,7 @@ function rerollPart(part) {
     if (!pool.length) pool = J.STYLE_ORDER.filter(k => k !== P.style);
     P.style = pool[Math.floor(Math.random() * pool.length)];
     P.colors.enabled = false;
-    msg = `スタイル：${J.STYLES[P.style].name}`;
+    msg = `Estilo：${J.STYLES[P.style].name}`;
   } else if (part === 'mood') {
     const keepE = lockedEnabled(), keepP = lockedParams();
     const th = J.THEMES[P.themeId] ? P.themeId : null;
@@ -37723,11 +37974,11 @@ function rerollPart(part) {
     if (r.balladMotion) P.balladMotion = r.balladMotion;
     for (const k of ['wa', 'extra', ...J.SET_ORDER]) if (r[k] === true) P[k] = true;     // switches the theme needs
     restoreEnabled(keepE); restoreParams(keepP);
-    msg = `雰囲気：${J.MOODS[r.mood].name}`;
+    msg = `Ambiente：${J.MOODS[r.mood].name}`;
   } else if (part === 'cut') {
     if (J.ballad?.themeOf(P) === 'ballad') { balladReroll(); return; }
     P.seed = (Math.random() * 1e9) | 0;
-    msg = '構成：レイアウトと動きを再抽選';
+    msg = 'Arrangement: rerolled layout and motion';
   }
   fontKey = ''; syncUI(); replan(); commit();
   toast(msg);
@@ -37736,18 +37987,18 @@ function rerollPart(part) {
 function showNow() {
   const el = $('easyNow'); if (!el || !S.plan || el.closest('[hidden]')) return;
   const P = S.project, sc = S.plan.style.schemes[0];
-  const moodName = P.mood && J.MOODS[P.mood] ? J.MOODS[P.mood].name : 'カスタム';
+  const moodName = P.mood && J.MOODS[P.mood] ? J.MOODS[P.mood].name : 'Personalizado';
   const fk = S.plan.style.fonts.display[0];
   const fontName = J.FONTS[fk] ? (J.faceOf ? J.faceOf(fk) : J.FONTS[fk]).label : fk;   // the face actually drawn for the lyric language
   const cuts = S.plan.cuts.filter(c => c.line >= 0 && c.layout !== 'interlude');
   const kinds = new Set(cuts.map(c => c.layout)).size;
   const row = (k, v) => `<div class="now-row"><span class="k">${k}</span><span class="v">${v}</span></div>`;
-  el.innerHTML = row('スタイル', `<b>${escapeHtml(J.STYLES[P.style].name)}</b>`)
-    + row('雰囲気', escapeHtml(moodName))
-    + row('配色', `<span class="swatches">${swatchHTML([sc.bg, sc.fg, sc.accent, sc.ghostA, sc.ghostB])}</span>${P.colors.accentOn ? '<span class="tagl">ランダム</span>' : ''}`)
-    + row('見出し書体', escapeHtml(fontName))
-    + row('構成', `${cuts.length} カット・レイアウト ${kinds} 種`)
-    + row('演出', `加工 ${cuts.filter(c => c.treat && c.treat !== 'none').length}・背景 ${new Set(cuts.map(c => c.bg).filter(b => b && b !== 'none')).size}種・カメラ ${cuts.filter(c => c.cam && c.cam !== 'push').length}`);
+  el.innerHTML = row('Estilo', `<b>${escapeHtml(J.STYLES[P.style].name)}</b>`)
+    + row('Ambiente', escapeHtml(moodName))
+    + row('Paleta', `<span class="swatches">${swatchHTML([sc.bg, sc.fg, sc.accent, sc.ghostA, sc.ghostB])}</span>${P.colors.accentOn ? '<span class="tagl">Aleatorio</span>' : ''}`)
+    + row('Display font', escapeHtml(fontName))
+    + row('Composición', `${cuts.length} cuts · Layout ${kinds} types`)
+    + row('Efectos', `Treatment ${cuts.filter(c => c.treat && c.treat !== 'none').length} · Background ${new Set(cuts.map(c => c.bg).filter(b => b && b !== 'none')).size} types · Camera ${cuts.filter(c => c.cam && c.cam !== 'push').length}`);
 }
 let toastTimer = 0;
 function toast(m, cols) {
@@ -37790,7 +38041,7 @@ function mobileInit() {
 }
 
 /* ---------------- fx tab ---------------- */
-const FX = [['motion', '動きの強さ'], ['glitch', 'グリッチ'], ['chroma', '色ズレ'], ['decor', '装飾の量'], ['density', 'カットの細かさ'], ['texture', '質感'], ['bgSwitch', '背景の切替']];
+const FX = [['motion', 'Motion strength'], ['glitch', 'Glitch'], ['chroma', 'Color offset'], ['decor', 'Decoration amount'], ['density', 'Cut density'], ['texture', 'Texture'], ['bgSwitch', 'Background changes']];
 function renderFx() {
   const box = $('fxSliders'); box.innerHTML = '';
   FX.forEach(([k, label]) => {
@@ -37814,7 +38065,7 @@ function renderFx() {
 }
 
 /* ---------------- technique tab ---------------- */
-const GROUPS = [['layout', 'レイアウト'], ['enter', '登場'], ['hold', '保持'], ['exit', '退場'], ['decor', '装飾'], ['treat', '文字の加工'], ['bg', '背景'], ['cam', 'カメラ'], ['fx', '画面効果'], ['trans', 'カット間のつなぎ']];
+const GROUPS = [['layout', 'Layout'], ['enter', 'Entrance'], ['hold', 'Hold'], ['exit', 'Exit'], ['decor', 'Decoration'], ['treat', 'Text treatments'], ['bg', 'Background'], ['cam', 'Camera'], ['fx', 'Screen effects'], ['trans', 'Transitions']];
 const openGroups = new Set();
 function techItems(g) { return J.order(g).filter(k => J.registry(g)[k] && !J.registry(g)[k].special); }
 
@@ -37923,7 +38174,7 @@ function renderTech() {
     d.addEventListener('toggle', () => { if (d.open) { openGroups.add(g); build(); queueThumbs(list); } else openGroups.delete(g); });
     const lked = !!locksOf().tech[g];
     d.innerHTML = `<summary><span class="tg-name">${label}</span><span class="tg-cnt mono">${onN}/${items.length}</span>`
-      + `<button type="button" class="icon ghost lk pro-only" data-lk="${g}" aria-pressed="${lked}" title="${lked ? LOCK_TITLE_OFF : TECH_LOCK_ON}">${ICON.lock}</button></summary><div class="tg-tools"><button class="ghost small" data-a="on">すべてON</button><button class="ghost small" data-a="off">すべてOFF</button><button class="ghost small" data-a="flip">反転</button></div>`;
+      + `<button type="button" class="icon ghost lk pro-only" data-lk="${g}" aria-pressed="${lked}" title="${lked ? LOCK_TITLE_OFF : TECH_LOCK_ON}">${ICON.lock}</button></summary><div class="tg-tools"><button class="ghost small" data-a="on">All on</button><button class="ghost small" data-a="off">All off</button><button class="ghost small" data-a="flip">Invert</button></div>`;
     const [tw, th] = (() => {
       const [W, H] = J.designSize(S.project.aspect || '16:9');
       const h = 90; return [Math.max(80, Math.round(h * W / H)), h];
@@ -37932,8 +38183,8 @@ function renderTech() {
     const fillCards = () => shown.forEach(k => {
       const l = document.createElement('label');
       l.className = 'tcard';
-      l.title = k + (tbl[k].tags && tbl[k].tags.length ? '（' + tbl[k].tags.map(t => (J.MOODS[t] ? J.MOODS[t].name : t)).join('・') + '）' : '');
-      if (!J.randomOk(S.project, g, k)) { l.classList.add('set-off'); l.title += tbl[k].extra && S.project.extra !== true ? '（追加分がオフのため、自動では選ばれません）' : tbl[k].set && !J.setOn(S.project, tbl[k].set) ? '（このセットがオフのため、自動では選ばれません）' : '（和風の演出がオフのため、自動では選ばれません）'; }
+      l.title = k + (tbl[k].tags && tbl[k].tags.length ? '（' + tbl[k].tags.map(t => (J.MOODS[t] ? J.MOODS[t].name : t)).join(' · ') + '）' : '');
+      if (!J.randomOk(S.project, g, k)) { l.classList.add('set-off'); l.title += tbl[k].extra && S.project.extra !== true ? ' (new effects disabled for automatic picks)' : tbl[k].set && !J.setOn(S.project, tbl[k].set) ? ' (this set is off for automatic picks)' : ' (Japanese motifs disabled for automatic picks)'; }
       l.innerHTML = `<canvas width="${tw}" height="${th}" data-g="${g}" data-k="${k}"></canvas><span class="tcard-name"><input type="checkbox" ${en[k] !== false ? 'checked' : ''}> <span>${escapeHtml(tbl[k].name)}</span>${setBadges(tbl[k])}</span>`;
       const cv = l.querySelector('canvas');
       l.querySelector('input').addEventListener('change', e => { en[k] = e.target.checked; S.project.mood = null; d.querySelector('.tg-cnt').textContent = `${items.filter(x => en[x] !== false).length}/${items.length}`; replanSoon(60); });
@@ -37968,17 +38219,17 @@ function syncOut() {
   document.querySelectorAll('.centerDirSel').forEach(el => { el.value = S.project.centerDir === 'lr' ? 'lr' : 'tb'; });
   const kb = $('keyBadge');
   kb.hidden = k === 'off';
-  if (k !== 'off') kb.innerHTML = `<i style="background:${J.KEY_BG[k]}"></i>${k === 'green' ? 'グリーンバック' : 'ブラックバック'}`;
+  if (k !== 'off') kb.innerHTML = `<i style="background:${J.KEY_BG[k]}"></i>${k === 'green' ? 'Fondo verde' : 'Fondo negro'}`;
 }
 // the codec check is slow in some browsers: at start-up, let the first preview frames paint before asking
 function codecNoteSoon() { (window.requestIdleCallback || (f => setTimeout(f, 400)))(() => codecNote(), { timeout: 1500 }); }
 async function codecNote() {
   const [w, h] = J.outputSize(S.project);
   const vc = await J.pickVideoCodec(w, h, S.project.fps, 12e6);
-  $('codecNote').textContent = vc ? `このブラウザでは ${vc.label} で書き出します（${w}×${h} / ${S.project.fps}fps）。書き出し中はタブを開いたままにしてください。` : 'このブラウザは動画エンコード（WebCodecs）に対応していません。Chrome / Edge の最新版で開くか、連番PNGを使ってください。';
+  $('codecNote').textContent = vc ? `This browser exports with ${vc.label} at (${w}×${h} / ${S.project.fps}fps). Keep this tab open during export.` : 'Video encoding (WebCodecs) is unavailable here. Try the latest Chrome or Edge, or export a PNG sequence.';
   $('btnMP4').disabled = !vc; $('eMP4').disabled = !vc;
   ['btnMP4File', 'eMP4File'].forEach(id => { $(id).hidden = !vc || !canPickFile(); });
-  if (!vc) $('eMP4').title = 'このブラウザは MP4 書き出しに対応していません（Chrome / Edge 推奨）';
+  if (!vc) $('eMP4').title = 'Este navegador no permite exportar MP4 (se recomienda Chrome o Edge)';
 }
 const EXP_BTNS = ['btnCompleteMP4', 'btnCompleteMP4File', 'eCompleteMP4', 'eCompleteMP4File', 'btnMP4', 'btnPNG', 'btnPNGA', 'btnPNGL', 'eMP4', 'btnMP4File', 'eMP4File', 'ePNG', 'ePNGA', 'ePNGL'];
 function baseName() {
@@ -37989,7 +38240,7 @@ const canPickFile = () => typeof window.showSaveFilePicker === 'function' && !do
 async function runExport(kind) {
   if (S.exporting) return;
   const complete = kind === 'complete' || kind === 'completefile';
-  if (complete && !J.workBackground.state.media) { toast('背景素材を選択してください'); return; }
+  if (complete && !J.workBackground.state.media) { toast('Selecciona un archivo multimedia de fondo'); return; }
   const completeName = complete ? J.completeFileName(S.project) : null;
   // 大きな動画用: the save dialog must open straight from the click (before anything is awaited)
   let file = null, fileName = '';
@@ -37997,7 +38248,7 @@ async function runExport(kind) {
     try {
       const hnd = await window.showSaveFilePicker({ suggestedName: completeName || baseName() + rangeSuffix() + '.mp4', types: [{ description: 'MP4', accept: { 'video/mp4': ['.mp4'] } }] });
       file = await hnd.createWritable(); fileName = hnd.name;
-    } catch (e) { if (e && e.name === 'AbortError') return; toast('保存先を開けませんでした: ' + (e && e.message ? e.message : e)); return; }
+    } catch (e) { if (e && e.name === 'AbortError') return; toast('No se pudo abrir el archivo de destino: ' + (e && e.message ? e.message : e)); return; }
   }
   pause();
   const ac = new AbortController(); S.exporting = ac; J.workBackground?.setExporting(true);
@@ -38005,7 +38256,7 @@ async function runExport(kind) {
   const setText = m => boxes.forEach(b => { b.querySelector('.exp-text').textContent = m; });
   const txt = { set textContent(m) { setText(m); }, get textContent() { return boxes[0].querySelector('.exp-text').textContent; } };
   boxes.forEach(b => { b.hidden = false; b.querySelector('.exp-bar').style.width = '0%'; });
-  setText('準備中…');
+  setText('Preparando…');
   EXP_BTNS.forEach(id => { $(id).disabled = true; });
   const onProgress = (p, m) => { boxes.forEach(b => { b.querySelector('.exp-bar').style.width = (p * 100).toFixed(1) + '%'; }); setText(m); };
   const t0 = performance.now();
@@ -38014,36 +38265,36 @@ async function runExport(kind) {
   let wake = null; try { if (navigator.wakeLock) wake = await navigator.wakeLock.request('screen'); } catch (e) { wake = null; }
   // スマホ: at most 1080p (phones run out of memory / encoder time at 1440p and 4K)
   const proj = S.mode === 'mobile' && (S.project.res || 1080) > 1080 ? Object.assign({}, S.project, { res: 1080 }) : S.project;
-  if (proj !== S.project) toast('スマホの画面では 1080p で書き出します');
+  if (proj !== S.project) toast('En el diseño para móvil, la exportación será como máximo de 1080p');
   try {
     await J.ensureFonts(S.project.lyrics + (S.project.title || '') + (S.project.artist || '') + HUD_CHARS, J.fontsOfPlan(S.plan));
     const lost = J.missingUserFonts(J.fontsOfPlan(S.plan).concat(Object.values(S.project.fonts || {})));
-    if (lost.length) throw new Error(`読み込んだ書体（${[...new Set(lost)].join('・')}）がこのブラウザにないため、書き出しを止めました。「フォント」から同じファイルを読み込み直すか、別の書体を選んでください`);
+    if (lost.length) throw new Error(`The uploaded font (${[...new Set(lost)].join(', ')}) is not in this browser, so the export was stopped. Load the same file again under Fonts, or pick another font`);
     if (kind === 'mp4' || kind === 'mp4file' || complete) {
       const plan = S.plan, range = exportRange(), span = J.exportSpan(plan, range);
       const exporter = complete ? J.exportCompleteMP4 : J.exportMP4;
       const r = await exporter({ plan, project: proj, audio: S.project.includeAudio !== false ? S.audio : null, quality: S.project.quality || 'high', onProgress, signal: ac.signal, range, file, ...(complete ? { media: J.workBackground.state.media, background: J.workBackground.getSettings() } : {}) });
       file = null;
-      txt.textContent = `完成 ${r.blob ? (r.blob.size / 1048576).toFixed(1) + 'MB・' : ''}${r.codec}${r.audio ? ' + ' + r.audio.toUpperCase() : ''}・${((performance.now() - t0) / 1000).toFixed(0)}秒`;
+      txt.textContent = `Done: ${r.blob ? (r.blob.size / 1048576).toFixed(1) + 'MB · ' : ''}${r.codec}${r.audio ? ' + ' + r.audio.toUpperCase() : ''} · ${((performance.now() - t0) / 1000).toFixed(0)}s`;
       if (r.blob) {
         const name = completeName || baseName() + rangeSuffix() + '.mp4';
         const res = await J.saveFile(name, r.blob);
-        if (res === 'declined') txt.textContent += '（保存はキャンセルされました）';
+        if (res === 'declined') txt.textContent += ' (save canceled)';
         offerShare(boxes, r.blob, name);
-      } else txt.textContent += `・「${fileName}」に保存しました`;
-      if (r.tried && r.tried.length) txt.textContent += '（最初の方法では失敗したため、別のエンコーダーで書き出しました）';
+      } else txt.textContent += ` · saved to “${fileName}”`;
+      if (r.tried && r.tried.length) txt.textContent += ' (the first method failed, so another encoder was used)';
       // audio that some players cannot play (Opus), or none at all: save the soundtrack as WAV next to it
       if (r.audioWanted && r.audio !== 'aac') {
         await J.saveFile(baseName() + rangeSuffix() + '_audio.wav', J.audioWav(S.audio.buffer, span.dur, span.t0));
-        txt.textContent += r.audio ? '。このブラウザでは音声が Opus になり、iPhone・QuickTime などでは音が出ないことがあるため、音声を WAV でも保存しました' : '。このブラウザは音声を書き出せないため、音声を WAV で別に保存しました（動画編集ソフトで重ねてください）';
-      } else if (S.project.includeAudio !== false && !S.audio && S.project.audioName) txt.textContent += '。曲が読み込まれていないため音声なしです（「曲を読み込む」から読み込み直してください）';
+        txt.textContent += r.audio ? '. This browser encodes audio as Opus, which iPhone, QuickTime and some players cannot play, so the audio was also saved as WAV' : '. This browser cannot encode audio, so the audio was saved separately as WAV (combine it in a video editor)';
+      } else if (S.project.includeAudio !== false && !S.audio && S.project.audioName) txt.textContent += '. No song is loaded, so the video has no audio (load the song again with “Load song”)';
     } else {
       const blob = await J.exportPNGZip({ plan: S.plan, project: proj, transparent: kind === 'pnga', layers: kind === 'pngl', onProgress, signal: ac.signal, range: exportRange() });
-      txt.textContent = `完成 ${(blob.size / 1048576).toFixed(1)}MB`;
+      txt.textContent = `Done: ${(blob.size / 1048576).toFixed(1)}MB`;
       await J.saveFile(baseName() + rangeSuffix() + (kind === 'pnga' ? '_alpha' : kind === 'pngl' ? '_layers' : '') + '_png.zip', blob);
     }
   } catch (e) {
-    txt.textContent = 'エラー: ' + (e && e.message ? e.message : e);
+    txt.textContent = 'Error: ' + (e && e.message ? e.message : e);
     console.error(e);
     if (file) { try { await file.abort(); } catch (e2) {} }
   } finally {
@@ -38081,7 +38332,7 @@ function startTap(from = 0) {
   const t0 = from === 0 ? 0 : Math.max(0, prev.start + 0.01, cur.start - 2.5);      // a little before the line, never before the previous one
   pause(); seek(t0); updateTap();
   $('tapBtn').focus();
-  if (from > 0) toast(`${from + 1}行目からタップで同期します（${J.fmtTime(t0)} から再生）`);
+  if (from > 0) toast(`Tap sync from line ${from + 1} (playing from ${J.fmtTime(t0)})`);
   // カウントダウン: 3, 2, 1 — then the song starts
   const tap = S.tap;
   if (opt.count) {
@@ -38094,7 +38345,7 @@ function startTap(from = 0) {
     step();
   } else play();
 }
-/* タップ同期の速さ・カウントダウン: remembered in this browser */
+/* タップ同期の速さ · カウントダウン: remembered in this browser */
 function tapOpts() {
   let o = null; try { o = JSON.parse(localStorage.getItem('jizura.tapOpts') || 'null'); } catch (e) {}
   const rate = o && [1, 0.75, 0.5].includes(+o.rate) ? +o.rate : 1;
@@ -38119,7 +38370,7 @@ function tapCut() {
   if (!S.tap || S.tap.counting || S.tap.cl == null) return;
   const li = S.tap.cl, k = S.tap.ck | 0, ln = S.plan.lines[li];
   const n = S.plan.cuts.filter(c => c.line === li && J.LAYOUTS[c.layout] && !J.LAYOUTS[c.layout].special).length;
-  if (!ln || k < 1 || k >= n) { toast('この行にはこれ以上カットがありません'); return; }
+  if (!ln || k < 1 || k >= n) { toast('No hay más cortes en esta línea'); return; }
   const cur = S.project.overrides[li] || {}, ct = Object.assign({}, cur.cutTime || {});
   S.tap.done.push({ cut: true, li, k, had: ct[k] });
   ct[k] = +Math.max(0, S.t - ln.start).toFixed(3);
@@ -38151,7 +38402,7 @@ function stopTap() {
   $('tapPanel').hidden = true; $('btnTap').setAttribute('aria-pressed', 'false'); replan(); flushSave(); }
 function updateTap() {
   const ln = S.plan.lines[S.tap.i];
-  $('tapLine').textContent = ln ? `${S.tap.i + 1}. ${ln.interlude ? '〔間奏〕' : ln.text}` : '—';
+  $('tapLine').textContent = ln ? `${S.tap.i + 1}. ${ln.interlude ? '[interlude]' : ln.text}` : '—';
   const bb = $('tapBack'); if (bb) bb.disabled = !S.tap.done.length;
   $('tapPanel').classList.toggle('compact', S.tap.done.length >= 3);  // 最初の数回が終わったら説明を畳んで、固定しても邪魔にならないように
 }
@@ -38163,7 +38414,7 @@ function syncUI() {
   $('songTitle').value = S.project.title || ''; $('songArtist').value = S.project.artist || '';
   $('lyrics').value = S.project.lyrics;
   $('bpm').value = S.project.timing.bpm > 0 ? S.project.timing.bpm : '';
-  $('bpm').placeholder = S.audio ? `自動 ${S.audio.bpm}` : 'なし';
+  $('bpm').placeholder = S.audio ? `Automático ${S.audio.bpm}` : 'Ninguno';
   $('offset').value = S.project.timing.offset ?? 0.4;
   $('lineScale').value = S.project.timing.lineScale ?? 1;
   $('snap').checked = !!S.project.timing.snap;
@@ -38184,7 +38435,7 @@ function bind() {
     remember();
     S.project.lang = e.target.value; replan(); renderFontRoles(); commit(); flushSave();
     const l = J.resolveLang(S.project);
-    toast((S.project.lang === 'auto' ? '歌詞の言語：自動判定 → ' : '歌詞の言語：') + J.LANG_LABEL[l]);
+    toast((S.project.lang === 'auto' ? 'Lyrics language: auto-detect → ' : 'Lyrics language: ') + J.LANG_LABEL[l]);
   });
   $('songTitle').addEventListener('input', e => { S.project.title = e.target.value; replanSoon(300); });
   $('songArtist').addEventListener('input', e => { S.project.artist = e.target.value; replanSoon(300); });
@@ -38267,13 +38518,13 @@ function bind() {
     renderTech(); drawStyleGrid(); replan(); commit(); flushSave();
     toast(e.target.checked ? msgOn : msgOff);
   }));
-  setSwitch('extra-toggle', 'extra', true, '追加分の演出：使う', '追加分の演出：使わない（最初の公開版の演出だけ）');
-  setSwitch('wa-toggle', 'wa', true, '和風の演出：使う', '和風の演出：使わない（おまかせ・シャッフルで選ばれません）');
-  setSwitch('typo-toggle', 'typo', true, '文字PV系の部品：使う', '文字PV系の部品：使わない（おまかせ・シャッフルで選ばれません）');
-  setSwitch('kinetic-toggle', 'kinetic', true, 'キネティックの部品：使う', 'キネティックの部品：使わない（おまかせ・シャッフルで選ばれません）');
-  setSwitch('horror-toggle', 'horror', true, 'ホラーの演出：使う（おまかせの雰囲気に「ホラー」が加わります）', 'ホラーの演出：使わない');
-  setSwitch('unify-toggle', 'unify', true, '統一感：オン（パートごとにそろえ、キメ・モーフ・太さも使います）', '統一感：オフ');
-  setSwitch('typeset-toggle', 'typeset', true, '文字整列：オン（字間・助詞・英字・0.2秒先・効果控えめ）', '文字整列：オフ');
+  setSwitch('extra-toggle', 'extra', true, 'New effects: on', 'New effects: off (original set only)');
+  setSwitch('wa-toggle', 'wa', true, 'Japanese motifs: on', 'Japanese motifs: off for random picks');
+  setSwitch('typo-toggle', 'typo', true, 'Typographic parts: on', 'Typographic parts: off (not picked by Randomize or Shuffle)');
+  setSwitch('kinetic-toggle', 'kinetic', true, 'Kinetic parts: on', 'Kinetic parts: off (not picked by Randomize or Shuffle)');
+  setSwitch('horror-toggle', 'horror', true, 'Horror effects: on (Randomize adds a Horror mood)', 'Horror effects: off');
+  setSwitch('unify-toggle', 'unify', true, 'Unified look: on (parts match; hits, morphs and weight too)', 'Estilo unificado: desactivado');
+  setSwitch('typeset-toggle', 'typeset', true, 'Typesetting: on (spacing, particles, Latin, 0.2 s lead, fewer effects)', 'Alineación tipográfica: desactivada');
   $('fxKoma').addEventListener('change', e => { const k = +e.target.value; S.project.fx.koma = k; S.project.fx.onTwos = k > 0; S.project.mood = null; replan(); });
   $('fxHud').addEventListener('change', e => { S.project.fx.hud = e.target.value; replan(); });
   $('fxHideNo').addEventListener('change', e => { remember(); S.project.fx.hideNo = e.target.checked; replan(); commit(); });
@@ -38293,8 +38544,8 @@ function bind() {
     const name = $('localFont').value.trim(); if (!name) return;
     const key = 'local_' + name.replace(/\s+/g, '_');
     const weight = /bold|太|black|heavy|w[6-9]|[6-9]00/i.test(name) ? 700 : 400;
-    J.addUserFont(key, name + '（PC）', name, weight);
-    S.project.userFonts = (S.project.userFonts || []).filter(u => u.key !== key).concat([{ key, label: name + '（PC）', family: name, weight }]);
+    J.addUserFont(key, name + ' (installed)', name, weight);
+    S.project.userFonts = (S.project.userFonts || []).filter(u => u.key !== key).concat([{ key, label: name + ' (installed)', family: name, weight }]);
     S.project.fonts.display = key; $('localFont').value = '';
     fontKey = ''; renderFontRoles(); replan();
   });
@@ -38305,7 +38556,7 @@ function bind() {
       S.project.userFonts = (S.project.userFonts || []).filter(x => x.key !== uf.key).concat([uf]);
       S.project.fonts.display = uf.key; fontKey = ''; renderFontRoles(); replan(); flushSave();
     }
-    catch (err) { showMsg('フォントを読み込めませんでした'); setTimeout(() => showMsg(null), 2500); }
+    catch (err) { showMsg('No se pudo cargar la fuente'); setTimeout(() => showMsg(null), 2500); }
   });
   ['outAspect', 'eAspect'].forEach(id => $(id).addEventListener('change', e => { S.project.aspect = e.target.value; syncOut(); replan(); codecNote(); }));
   ['outRes', 'eRes'].forEach(id => $(id).addEventListener('change', e => { S.project.res = +e.target.value; syncOut(); autosave(); codecNote(); }));
@@ -38314,17 +38565,17 @@ function bind() {
   ['outKey', 'eKey'].forEach(id => $(id).addEventListener('change', e => {
     S.project.keyBg = e.target.value; syncOut(); replan(); flushSave();
     const k = J.keyMode(S.project);
-    toast(k ? `背景：${k === 'green' ? 'グリーンバック' : 'ブラックバック'}（白い文字と演出だけ）` : '背景：通常（スタイルの配色）');
+    toast(k ? `Background：${k === 'green' ? 'Fondo verde' : 'Fondo negro'}（white text and effects only）` : 'Background：Style colors');
   }));
   $('outAudio').addEventListener('change', e => { S.project.includeAudio = e.target.checked; autosave(); });
   document.querySelectorAll('.centerDirSel').forEach(el => el.addEventListener('change', e => {
     S.project.centerDir = e.target.value; syncOut(); replan(); flushSave();
-    toast(e.target.value === 'lr' ? '縦長の画面：左右に分けます' : '縦長の画面：上下に分けます');
+    toast(e.target.value === 'lr' ? 'Tall frames: split left / right' : 'Tall frames: split top / bottom');
   }));
   ['outCenter', 'eCenter'].forEach(id => $(id).addEventListener('change', e => {
     S.project.centerFree = e.target.checked; syncOut(); replan(); flushSave();
     const tall = S.plan.H > S.plan.W * 1.1 && S.project.centerDir !== 'lr';
-    toast(e.target.checked ? `中央を空けました：文字と演出を${tall ? '上下' : '左右'}に置きます` : '中央を空けるのをやめました');
+    toast(e.target.checked ? `Centre kept free: lyrics and effects go ${tall ? 'top / bottom' : 'left / right'}` : 'Se dejó de reservar espacio en el centro');
   }));
   $('btnMP4').addEventListener('click', () => runExport('mp4'));
   ['btnCompleteMP4','eCompleteMP4'].forEach(id => $(id).addEventListener('click', () => runExport('complete')));
@@ -38354,7 +38605,7 @@ function bind() {
   $('eMood').addEventListener('click', () => rerollPart('mood'));
   $('eCut').addEventListener('click', () => rerollPart('cut'));
   $('ePalette').addEventListener('click', () => { randomPalette(); restartPreview(); });
-  // 利用について（出力物の権利・ライセンス）
+  // 利用について（出力物の権利 · ライセンス）
   const dlg = $('termsDlg');
   const openTerms = () => { if (dlg.showModal) { if (!dlg.open) dlg.showModal(); } else dlg.setAttribute('open', ''); };
   document.querySelectorAll('.terms-open').forEach(b => b.addEventListener('click', openTerms));
@@ -38370,17 +38621,17 @@ function bind() {
   }));
   $('fileLrc').addEventListener('change', async e => {
     const f = e.target.files && e.target.files[0]; e.target.value = ''; if (!f) return;
-    if (f.size > 2e6) { toast('LRC ファイルが大きすぎます'); return; }
+    if (f.size > 2e6) { toast('El archivo LRC es demasiado grande'); return; }
     let text = '';
     try { const buf = await f.arrayBuffer(); try { text = new TextDecoder('utf-8', { fatal: true }).decode(buf); } catch (e2) { text = new TextDecoder('shift_jis').decode(buf); } }
-    catch (err) { toast('LRC を読み込めませんでした'); return; }
-    if (S.project.lyrics.trim() && !window.confirm('今の歌詞を LRC の内容に置き換えます（行ごとの時刻・指定・書き出す範囲も消えます。「元に戻す」で戻せます）。よろしいですか？')) return;
+    catch (err) { toast('No se pudo leer el archivo LRC'); return; }
+    if (S.project.lyrics.trim() && !window.confirm('Replace the current lyrics with the LRC file? (Line times, per-line settings and the export range are cleared too. Undo brings them back.)')) return;
     loadLrc(text);
   });
   ['btnLRC', 'eLRC'].forEach(id => $(id).addEventListener('click', saveLrc));
   $('btnReset').addEventListener('click', () => {
     const dlg = $('resetDlg');
-    if (!dlg || typeof dlg.showModal !== 'function') { if (window.confirm('歌詞・曲・設定・履歴をすべて消して、最初の状態に戻します。元に戻すことはできません。')) resetAll(); return; }
+    if (!dlg || typeof dlg.showModal !== 'function') { if (window.confirm('Clear lyrics, song, settings and history and start over? This cannot be undone.')) resetAll(); return; }
     dlg.returnValue = ''; dlg.showModal();
   });
   $('resetDlg').addEventListener('close', () => { if ($('resetDlg').returnValue === 'reset') resetAll(); });
@@ -38395,7 +38646,7 @@ function bind() {
       ED.undo = []; ED.redo = []; H.list = []; H.i = -1;
       syncUI(); replan(); restoreFonts(); commit(); updateEditBtns(); flushSave();
     }
-    catch (err) { showMsg('プロジェクトを読み込めませんでした'); setTimeout(() => showMsg(null), 2500); }
+    catch (err) { showMsg('No se pudo abrir el proyecto'); setTimeout(() => showMsg(null), 2500); }
     e.target.value = '';
   });
   document.addEventListener('keydown', e => {
@@ -38422,29 +38673,29 @@ function bind() {
 let audioSeq = 0;
 async function loadAudioFile(f, restored) {
   const my = ++audioSeq;                      // only the latest choice may win (an earlier, slower analysis is dropped)
-  $('audioName').textContent = '解析中…';
+  $('audioName').textContent = 'Analizando audio…';
   try {
     pause();
     const a = await J.analyzeAudio(f);
     if (my !== audioSeq) return false;
     S.audio = a;
-    $('audioName').textContent = `${f.name}（${J.fmtTime(S.audio.duration)}・約${S.audio.bpm}BPM）` + (restored ? '・前回の曲' : '');
+    $('audioName').textContent = `${f.name}（${J.fmtTime(S.audio.duration)} · about ${S.audio.bpm}BPM）` + (restored ? ' · last song' : '');
     S.project.audioName = f.name;
     if (!restored && J.saveSong) J.saveSong(f);             // kept in this browser: a reload does not drop the song from exports
     S.project.timing.snap = true;
     syncUI(); replan();
     return true;
-  } catch (err) { if (my !== audioSeq) return false; $('audioName').textContent = '読み込めませんでした: ' + err.message; S.audio = null; return false; }
+  } catch (err) { if (my !== audioSeq) return false; $('audioName').textContent = 'No se pudo cargar: ' + err.message; S.audio = null; return false; }
 }
 
 /* ---------------- かんたんモードの案内ツアー ---------------- */
 const TOUR = [
-  { t: () => $('lyrics'), title: '1. 歌詞を入れる', text: '1行が1フレーズになります。空行で少し間が空き、[間奏 8] と書くと8秒の間奏（背景と装飾だけ）になります。' },
-  { t: () => $('audioFile').closest('label') || $('audioFile'), title: '2. 曲を読み込む', text: 'mp3 などを読み込むと拍を検出して、カットの切り替わりを合わせます。曲がなくても作れます。「タップで同期」で行の頭を合わせることもできます。' },
-  { t: () => $('btnOmakaseBig'), title: '3. おまかせで作る', text: 'スタイル・雰囲気・動き・配色・構成をまるごと決めます。押すたびに別の案になり、「◀ 前の案」で戻れます。' },
-  { t: () => $('btnPlay'), title: '4. 再生して確認する', text: '再生して見てみましょう。下のタイムラインでは、行の区切りをドラッグして動かせます（＋−で拡大）。' },
-  { t: () => $('lineList'), title: '5. 気になる行だけ直す', text: '行ごとに、歌詞を直す（✎）、カット数を決める、この行からタップし直す（◎）、この行だけ作り直す（サイコロ）ができます。' },
-  { t: () => $('eMP4').closest('.easy-sec') || $('eMP4'), title: '6. 書き出す', text: '画面比（縦長 9:16 など）と解像度を選んで MP4 を書き出します。「書き出す範囲」で選んだ行だけを書き出すこともできます。' },
+  { t: () => $('lyrics'), title: '1. Enter lyrics', text: 'One line is one phrase. A blank line adds a short pause; [interlude 8] makes an 8-second instrumental part (background and decorations only).' },
+  { t: () => $('audioFile').closest('label') || $('audioFile'), title: '2. Load the song', text: 'Load an mp3 or similar file: JIZURA finds the beats and times the cuts to them. It also works without a song. “Tap to sync” lets you mark where each line starts.' },
+  { t: () => $('btnOmakaseBig'), title: '3. Create a variation', text: 'Style, mood, motion, palette and arrangement are chosen for you. Each press makes a new variation; “◀ Previous” goes back.' },
+  { t: () => $('btnPlay'), title: '4. Play it', text: 'Play it back. On the timeline below you can drag the line markers (+ and − zoom).' },
+  { t: () => $('lineList'), title: '5. Fix single lines', text: 'For each line you can edit the lyrics (✎), set the number of cuts, redo tap sync from that line (◎) or reroll just that line (dice).' },
+  { t: () => $('eMP4').closest('.easy-sec') || $('eMP4'), title: '6. Export', text: 'Choose the aspect ratio (such as vertical 9:16) and resolution, then export MP4. “Export range” exports only the lines you pick.' },
 ];
 const TR = { i: -1 };
 function tourShow(i) {
@@ -38457,7 +38708,7 @@ function tourShow(i) {
   el.querySelector('.tour-title').textContent = st.title;
   el.querySelector('.tour-text').textContent = st.text;
   el.querySelector('.tour-prev').disabled = i === 0;
-  el.querySelector('.tour-next').textContent = i === n - 1 ? 'はじめる' : '次へ';
+  el.querySelector('.tour-next').textContent = i === n - 1 ? 'Start' : 'Next';
   if (tg && tg.scrollIntoView) tg.scrollIntoView({ block: 'center', behavior: 'auto' });
   requestAnimationFrame(() => tourPlace(tg));
   el.querySelector('.tour-next').focus();
@@ -38505,7 +38756,7 @@ async function restoreFonts() {
   if (!list.length) return;
   const missing = await J.restoreUserFonts(list);
   fontKey = ''; renderFontRoles(); replan();
-  if (missing.length) toast(`読み込んだ書体（${missing.join('・')}）がこのブラウザにありません。「フォント」から同じファイルを読み込み直してください（それまでは近い書体で表示します）`);
+  if (missing.length) toast(`The uploaded font (${missing.join(', ')}) is not in this browser. Load the same file again under Fonts (a similar font is used until then)`);
 }
 
 /* ---------------- boot ---------------- */
@@ -38536,7 +38787,7 @@ function balladReroll(targetKey) {
   if (!old && typeof matchMedia === 'function') settings.reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
   S.project = J.ballad.generate(S.project, settings, targetKey ? 'cut' : 'design', S.plan, targetKey, audioLike());
   fontKey = ''; syncUI(); replan(); commit(); flushSave();
-  toast(document.documentElement.lang === 'ja' ? 'バラード演出を再抽選しました' : 'Ballad motion rerolled');
+  toast(document.documentElement.lang === 'ja' ? 'Se volvieron a generar los efectos de balada' : 'Ballad motion rerolled');
 }
 
 J.ui = S;

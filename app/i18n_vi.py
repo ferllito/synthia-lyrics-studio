@@ -263,6 +263,9 @@ BODY = {
 }
 
 UI = {
+    'SRT を読み込みました（${parsed.count}字幕・開始と終了時刻を保持）': 'Đã tải SRT (${parsed.count} phụ đề; giữ nguyên thời gian bắt đầu và kết thúc)',
+    '背景素材を選択してください': 'Vui lòng chọn tư liệu nền',
+    'バラード演出を再抽選しました': 'Đã tạo lại hiệu ứng ballad',
     "'歌詞'": "'Lời bài hát'",
     '`前後の行と順番が入れ替わらないよう ${w.toFixed(2)} 秒にしました`': '`Đã đặt ${w.toFixed(2)} giây để giữ thứ tự các dòng`',
     "'このカットの開始時刻（手動）。空にすると自動に戻ります'": "'Thời điểm bắt đầu cảnh này (thủ công). Xóa trống để về tự động'",

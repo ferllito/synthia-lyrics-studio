@@ -27,7 +27,7 @@ Settings → Pages → Build and deployment → Source を GitHub Actions にし
 Actions → Build and deploy Pages → Run workflow（main）を実行します。
 mainへのpushでもビルドが実行されます。PRではビルド検査のみで、公開しません。
 `python build.py` → `python tools/verify_release.py` → 公開ファイルの組み立て → 配信を行います。
-_site/ にHTML7言語、サイトマップ、ライセンス、AEダウンロード用ファイルだけを配置します。
+_site/ にHTML8言語、PWAマニフェスト・アイコン・Service Worker、サイトマップ、ライセンス、AEダウンロード用ファイルだけを配置します。
 コード全体や上流のGoogle確認ファイルをPagesに配信しません。
 初回runはPages有効化前に開始したため失敗しましたが、有効化後の再実行で成功しています。公開結果文書を含む[後続runも成功](https://github.com/synthia-creative/synthia-lyrics-studio/actions/runs/37181828772)しました。
 
@@ -42,7 +42,7 @@ _site/ にHTML7言語、サイトマップ、ライセンス、AEダウンロー
 ## 公開後に確認済み
 
 - HTTPSの公開URLが200を返す
-- 7言語のページ・切替が動く
+- 8言語のページ・切替が動く
 - canonical/OG/hreflang/サイトマップがこの公開先を指す
 - Chrome/Edgeで、音源・LRC・保存・プレビュー・MP4/PNGを再確認
 - 390/430/768/1440/1920pxでレイアウト確認

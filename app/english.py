@@ -173,6 +173,9 @@ BODY = {
 }
 
 UI = {
+    'SRT を読み込みました（${parsed.count}字幕・開始と終了時刻を保持）': 'SRT loaded (${parsed.count} cues; start and end times preserved)',
+    '背景素材を選択してください': 'Select a background media file',
+    'バラード演出を再抽選しました': 'Ballad motion rerolled',
     "'歌詞'": "'Lyrics'",
     '`前後の行と順番が入れ替わらないよう ${w.toFixed(2)} 秒にしました`': '`Set to ${w.toFixed(2)} s so the lines stay in order`',
     "'このカットの開始時刻（手動）。空にすると自動に戻ります'": "'Start of this cut (set by hand). Clear it to go back to automatic'",

@@ -205,6 +205,9 @@ BODY = {
 }
 
 UI = {
+    'SRT を読み込みました（${parsed.count}字幕・開始と終了時刻を保持）': 'SRT dimuat (${parsed.count} subtitle; waktu awal dan akhir dipertahankan)',
+    '背景素材を選択してください': 'Pilih media latar terlebih dahulu',
+    'バラード演出を再抽選しました': 'Efek balada diacak ulang',
     "'歌詞'": "'Lirik'",
     '`前後の行と順番が入れ替わらないよう ${w.toFixed(2)} 秒にしました`': '`Diatur ke ${w.toFixed(2)} dtk agar urutan baris tetap`',
     "'このカットの開始時刻（手動）。空にすると自動に戻ります'": "'Awal cut ini (manual). Kosongkan untuk kembali otomatis'",

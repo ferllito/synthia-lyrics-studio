@@ -19,7 +19,7 @@ Actions配信ではPagesの設定から得たURLを SYNTHIA_SITE_URL でビル�
 - app/body.html: ヘッダーと入力パネルの順番
 - app/style.css: CSS変数、シアン・チャコールの操作画面
 - README*.md、CHANGELOG.md、.gitignore
-- 生成物: 7言語の index.html、sitemap.xml
+- 生成物: 8言語の index.html、sitemap.xml
 
 ## 新規追加
 

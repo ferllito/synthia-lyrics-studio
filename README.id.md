@@ -2,9 +2,9 @@
 
 Buat video lirik bergerak langsung di browser. JIZURA menggabungkan layout, animasi masuk, gerakan saat teks bertahan, animasi keluar, dekorasi, efek teks, latar, gerakan kamera, efek, dan transisi. Ganti seed atau tekan **Buat variasi** untuk mencoba susunan lain.
 
-**[Buka aplikasi Bahasa Indonesia](https://synthia-creative.github.io/synthia-lyrics-studio/id/)** · [Tiếng Việt](https://synthia-creative.github.io/synthia-lyrics-studio/vi/) · [日本語](README.md) · [English](README.en.md) · [繁體中文](https://synthia-creative.github.io/synthia-lyrics-studio/zh-hant/) · [简体中文](https://synthia-creative.github.io/synthia-lyrics-studio/zh-hans/) · [한국어](https://synthia-creative.github.io/synthia-lyrics-studio/ko/)
+**[Buka aplikasi Bahasa Indonesia](https://synthia-creative.github.io/synthia-lyrics-studio/id/)** · [Español](https://synthia-creative.github.io/synthia-lyrics-studio/) · [Tiếng Việt](https://synthia-creative.github.io/synthia-lyrics-studio/vi/) · [日本語](https://synthia-creative.github.io/synthia-lyrics-studio/ja/) · [English](https://synthia-creative.github.io/synthia-lyrics-studio/en/) · [繁體中文](https://synthia-creative.github.io/synthia-lyrics-studio/zh-hant/) · [简体中文](https://synthia-creative.github.io/synthia-lyrics-studio/zh-hans/) · [한국어](https://synthia-creative.github.io/synthia-lyrics-studio/ko/)
 
-Edisi Indonesia dan Jepang memakai format proyek serta data browser yang sama. Gunakan menu bahasa di bagian atas editor untuk berpindah edisi tanpa mengubah lirik atau pengaturan.
+Edisi Spanyol, Indonesia, dan bahasa lainnya memakai format proyek serta data browser yang sama. Gunakan menu bahasa di bagian atas editor untuk berpindah edisi tanpa mengubah lirik atau pengaturan.
 
 <details>
 <summary><h2>Mulai cepat</h2></summary>
